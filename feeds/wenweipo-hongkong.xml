@@ -4,11 +4,39 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Sun, 29 Nov 2026 18:51:18 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 01:22:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[李家超祝賀神舟二十三號載人飛行任務取得圓滿成功]]></title>
+            <link>https://www.wenweipo.com/a/202611/30/AP6b0ccfdbe4b028ec019627cc.html</link>
+            <guid>https://www.wenweipo.com/a/202611/30/AP6b0ccfdbe4b028ec019627cc.html</guid>
+            <pubDate>Mon, 30 Nov 2026 01:22:33 GMT</pubDate>
+            <description><![CDATA[香港特區政府行政長官李家超今日（11月30日）代表香港特別行政區熱烈祝賀國家神舟二十三號載人飛行任務取得圓滿成功，衷心感謝國家對香港參與航天任務的大力支持和信任。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[國際刑警組織第九十四屆全體大會今起在港舉行]]></title>
+            <link>https://www.wenweipo.com/a/202611/30/AP6b0cc780e4b028ec019625c9.html</link>
+            <guid>https://www.wenweipo.com/a/202611/30/AP6b0cc780e4b028ec019625c9.html</guid>
+            <pubDate>Mon, 30 Nov 2026 00:46:53 GMT</pubDate>
+            <description><![CDATA[全球警界重點盛會的國際刑警組織（INTERPOL）第九十四屆全體大會今日起一連四天在香港會議展覽中心舉行，是大會首次落戶香港。會議期間，將有約160個成員、共約740名代表出席，當中包括66名警務首長。會議議程聚焦「銀色通告（Silver Notice）」試點計劃成果、追緝逃犯的協作機制，以及人工智能（AI）衍生的犯罪與恐怖主義威脅等，並設雙邊會談與分組討論。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[港首位載荷專家入選升空　港科學家深感振奮]]></title>
+            <link>https://www.wenweipo.com/a/202611/30/AP6b0cc447e4b028ec01962524.html</link>
+            <guid>https://www.wenweipo.com/a/202611/30/AP6b0cc447e4b028ec01962524.html</guid>
+            <pubDate>Mon, 30 Nov 2026 00:33:09 GMT</pubDate>
+            <description><![CDATA[在國家邁向航天強國征程中，香港力量正加速全方位融入，協力寫下多個航天歷程新篇章。從香港首位載荷專家黎家盈入選升空並成為單次在軌駐留時間最長的中國女航天員，到香港科技大學研製「天韻相機」；從香港理工大學團隊藉相機指向系統及採樣裝置助力嫦娥任務，再到多所大學科學家相繼投入月壤分析、月面機器人及「天問三號」載荷研發等重要任務，香港科研人員持續受激勵，以智慧和熱忱貢獻國家航天事業。如今黎家盈完成任務即將凱旋返航，多位香港頂尖航天科學家深感振奮，並在各自領域作好準備，迎接下一次國家航天任務，再譜新史詩。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[張志遠、黎家盈、阿里「回家」　着陸場全保障迎接]]></title>
+            <link>https://www.wenweipo.com/a/202611/30/AP6b0cc102e4b028ec01962437.html</link>
+            <guid>https://www.wenweipo.com/a/202611/30/AP6b0cc102e4b028ec01962437.html</guid>
+            <pubDate>Mon, 30 Nov 2026 00:19:11 GMT</pubDate>
+            <description><![CDATA[11月29日23時42分，神舟二十三號載人飛船與空間站組合體成功分離。後續，神舟二十三號載人飛船返回艙在地面指令控制下擇機再入返回，在中國空間站出差的航天員張志遠、黎家盈、阿里踏上回家之旅。]]></description>
+        </item>
         <item>
             <title><![CDATA[中大於第六屆亞洲創新發明展獲14獎項 涵蓋醫療及機械人技術]]></title>
             <link>https://www.wenweipo.com/a/202611/30/AP6b0c7428e4b028ec01961c95.html</link>
@@ -85,34 +113,6 @@
             <guid>https://www.wenweipo.com/a/202611/29/AP6b0c0589e4b028ec019613df.html</guid>
             <pubDate>Sun, 29 Nov 2026 10:59:19 GMT</pubDate>
             <description><![CDATA[國際刑警組織第94屆全體大會(下稱「大會」)將於11月30日至12月3日在中國香港舉行，屆時來自196個成員的1,000餘名代表將來港參會，共同探討國際執法領域的優先事項、面臨的挑戰和應對策略。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[國際刑警組織第94屆全體大會明日開幕 警隊上下一心肩負使命全力迎接歷史時刻]]></title>
-            <link>https://www.wenweipo.com/a/202611/29/AP6b0c04ede4b028ec019613c8.html</link>
-            <guid>https://www.wenweipo.com/a/202611/29/AP6b0c04ede4b028ec019613c8.html</guid>
-            <pubDate>Sun, 29 Nov 2026 10:56:44 GMT</pubDate>
-            <description><![CDATA[國際刑警組織第九十四屆全體大會，將於明日（11月30日）起一連四日歷史性首次在香港舉行，逾千名來自全球196個成員和地區的警隊首長、政府高層及國際組織代表雲集香江。香港警務處今日（29日）在社交平台發放片段，指出國際刑警組織第94屆全體大會將於中國香港隆重揭幕。警隊上下一心，肩負使命，整裝待發全力迎接這歷史性時刻。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[（有片）青衣南一鐵皮倉起火烈焰沖天 消防列作三級火灌救]]></title>
-            <link>https://www.wenweipo.com/a/202611/29/AP6b0c0484e4b028ec019613b3.html</link>
-            <guid>https://www.wenweipo.com/a/202611/29/AP6b0c0484e4b028ec019613b3.html</guid>
-            <pubDate>Sun, 29 Nov 2026 10:54:59 GMT</pubDate>
-            <description><![CDATA[今日（29日）下午約5時36分，青衣油庫附近青衣南青南街和青衣路交界一個鐵皮倉發生火警，火勢猛烈，烈焰和濃煙席捲半空，遠處亦清晰可見。消防處於下午5時53分將火警升為三級，正動用兩條喉及兩隊煙帽隊灌救。​火警暫未接獲受傷報告。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[(有片) 文匯帶你玩香港 | 荷里活廣場麵包超人冬日星際之旅 打卡人潮掀聖誕高潮]]></title>
-            <link>https://www.wenweipo.com/a/202611/29/AP6b0c0282e4b028ec0196135f.html</link>
-            <guid>https://www.wenweipo.com/a/202611/29/AP6b0c0282e4b028ec0196135f.html</guid>
-            <pubDate>Sun, 29 Nov 2026 10:46:25 GMT</pubDate>
-            <description><![CDATA[聖誕將至，鑽石山荷里活廣場一樓明星廣場化身麵包超人宇宙，舉辦「荷里活廣場 x 麵包超人『冬日星際之旅』」主題活動。場內設有六大打卡區、期間限定店、免費照相館及粉絲見面會，連日來吸引大批市民一家大細到場朝聖，周末人流尤其墟冚，彈床區及打卡熱點不時出現排隊人龍。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[(有片) 筲箕灣道滙豐提款機異常 揭有額外讀卡晶片及微型攝影機]]></title>
-            <link>https://www.wenweipo.com/a/202611/29/AP6b0bf6c6e4b028ec019611f6.html</link>
-            <guid>https://www.wenweipo.com/a/202611/29/AP6b0bf6c6e4b028ec019611f6.html</guid>
-            <pubDate>Sun, 29 Nov 2026 09:56:20 GMT</pubDate>
-            <description><![CDATA[今日（29日）下午1時許，有解款公司職員發現在筲箕灣筲箕灣道滙豐銀行理財易中心，發現一部提款機十分可疑，因此通知滙豐銀行及報警求助。]]></description>
         </item>
     </channel>
 </rss>
