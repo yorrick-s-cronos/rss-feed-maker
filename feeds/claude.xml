@@ -4,11 +4,29 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[New ways to build with Claude on AWS]]></title>
+            <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+            <guid>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Claude Managed Agents for Amazon Bedrock is now available in public preview]]></title>
+            <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+            <guid>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Run Claude on premises via AWS AI Factories]]></title>
+            <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+            <guid>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Claude projects are now in beta on Team and Enterprise plans]]></title>
             <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
@@ -56,24 +74,6 @@
             <link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
             <guid>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</guid>
             <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing Claude Ship]]></title>
-            <link>https://claude.com/resources/articles/introducing-claude-ship</link>
-            <guid>https://claude.com/resources/articles/introducing-claude-ship</guid>
-            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Linked billing on the Claude Platform]]></title>
-            <link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
-            <guid>https://claude.com/resources/articles/linked-billing-on-claude-platform</guid>
-            <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests]]></title>
-            <link>https://claude.dev/blog/chaos-loop-claude-docs-launch/</link>
-            <guid>https://claude.dev/blog/chaos-loop-claude-docs-launch/</guid>
-            <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
