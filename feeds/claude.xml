@@ -4,11 +4,17 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Understanding the business value of Claude Code]]></title>
+            <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+            <guid>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[New ways to build with Claude on AWS]]></title>
             <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
@@ -67,12 +73,6 @@
             <title><![CDATA[Zero data retention with Enterprise Frontier Safeguards is now in beta]]></title>
             <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
             <guid>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
-            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The enterprise guide to securing coding agents]]></title>
-            <link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
-            <guid>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</guid>
             <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
