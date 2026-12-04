@@ -1,15 +1,12 @@
 {
-  "lastSuccess": "2026-12-03T18:13:46.041Z",
-  "articleCount": 8,
+  "lastSuccess": "2026-12-04T09:43:37.527Z",
+  "articleCount": 5,
   "knownLinks": [
-    "https://microsoft.ai/news/introducing-mai-licensed-weights/",
     "https://microsoft.ai/news/introducing-mai-image-2-7/",
     "https://microsoft.ai/news/introducing-mai-realtime-1/",
-    "https://microsoft.ai/news/microsoft-ignite-2026/",
     "https://microsoft.ai/news/introducing-mai-cyber-2-flash/",
     "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-    "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/",
-    "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/"
+    "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/"
   ],
   "consecutiveErrors": 0
 }
