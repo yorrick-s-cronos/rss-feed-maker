@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Fri, 04 Dec 2026 15:22:07 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 01:18:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[（有片）183艦亮相中國航展　055型導彈驅逐艦首次向公眾開放]]></title>
+            <link>https://www.wenweipo.com/a/202612/05/AP6b13664ee4b028ec0196d4dd.html</link>
+            <guid>https://www.wenweipo.com/a/202612/05/AP6b13664ee4b028ec0196d4dd.html</guid>
+            <pubDate>Sat, 05 Dec 2026 01:18:04 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[（有片）五機編隊升空！「航母三件套」航展首次同框亮相]]></title>
             <link>https://www.wenweipo.com/a/202612/04/AP6b12daa1e4b028ec0196caf5.html</link>
@@ -62,18 +68,6 @@
             <link>https://www.wenweipo.com/a/202612/04/AP6b1153c8e4b028ec0196a436.html</link>
             <guid>https://www.wenweipo.com/a/202612/04/AP6b1153c8e4b028ec0196a436.html</guid>
             <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[新華社記者採訪空軍八一飛行表演隊]]></title>
-            <link>https://www.wenweipo.com/a/202612/04/AP6b12681ce4b028ec0196bf83.html</link>
-            <guid>https://www.wenweipo.com/a/202612/04/AP6b12681ce4b028ec0196bf83.html</guid>
-            <pubDate>Fri, 04 Dec 2026 07:13:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[(有片) 蔡天鳳案│前警司鍾雅倫聞判淚眼 相信對蔡已有好交代]]></title>
-            <link>https://www.wenweipo.com/a/202612/04/AP6b12654fe4b028ec0196bf13.html</link>
-            <guid>https://www.wenweipo.com/a/202612/04/AP6b12654fe4b028ec0196bf13.html</guid>
-            <pubDate>Fri, 04 Dec 2026 07:01:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[今期「港」乜嘢 │平價自助/智能磅洗/咖啡慢活/中產護理  特色洗衣店 邊間先最掂？]]></title>
