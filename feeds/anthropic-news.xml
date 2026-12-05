@@ -4,11 +4,18 @@
         <title>Anthropic Newsroom</title>
         <link>https://www.anthropic.com/news</link>
         <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/anthropic-news.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Joint statement from Anthropic and OpenAI on recent advances in cryptography]]></title>
+            <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+            <guid>https://www.anthropic.com/news/joint-statement-cryptography</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.]]></description>
+        </item>
         <item>
             <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
             <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
@@ -168,13 +175,6 @@
             <guid>https://www.anthropic.com/news/barclays-scales-claude</guid>
             <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Introducing Claude Sonnet 5.5]]></title>
-            <link>https://www.anthropic.com/claude-sonnet-5-5</link>
-            <guid>https://www.anthropic.com/claude-sonnet-5-5</guid>
-            <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.]]></description>
         </item>
     </channel>
 </rss>
