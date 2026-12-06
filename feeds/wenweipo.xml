@@ -4,16 +4,28 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Sun, 06 Dec 2026 10:21:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 13:15:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[立法會強烈不滿和堅決反對美國聯同個別國家發表所謂中‍國人權狀況聯合聲明]]></title>
+            <link>https://www.wenweipo.com/a/202612/06/AP6b155fdce4b028ec01970a12.html</link>
+            <guid>https://www.wenweipo.com/a/202612/06/AP6b155fdce4b028ec01970a12.html</guid>
+            <pubDate>Sun, 06 Dec 2026 13:15:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[哈利波特聖誕樹來深圳了！港人可從口岸過關打卡消費]]></title>
+            <link>https://www.wenweipo.com/a/202612/06/AP6b1555e6e4b028ec019708e1.html</link>
+            <guid>https://www.wenweipo.com/a/202612/06/AP6b1555e6e4b028ec019708e1.html</guid>
+            <pubDate>Sun, 06 Dec 2026 12:32:35 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[（有片）航展手帳｜一場延續多年的航展奔赴　看見中國裝備的進階之路]]></title>
             <link>https://www.wenweipo.com/a/202612/06/AP6b15371ae4b028ec019705fd.html</link>
             <guid>https://www.wenweipo.com/a/202612/06/AP6b15371ae4b028ec019705fd.html</guid>
-            <pubDate>Sun, 06 Dec 2026 10:21:11 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 10:21:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[振翅長空 向新而行　看中國航展三十年]]></title>
@@ -74,12 +86,6 @@
             <link>https://www.wenweipo.com/a/202612/05/AP6b135b94e4b028ec0196d2a7.html</link>
             <guid>https://www.wenweipo.com/a/202612/05/AP6b135b94e4b028ec0196d2a7.html</guid>
             <pubDate>Sat, 05 Dec 2026 02:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[華潤燃氣獲香港綠色企業大獎「超卓環保安全健康獎」白金獎]]></title>
-            <link>https://www.wenweipo.com/a/202612/04/AP6b12bb44e4b028ec0196c8e3.html</link>
-            <guid>https://www.wenweipo.com/a/202612/04/AP6b12bb44e4b028ec0196c8e3.html</guid>
-            <pubDate>Fri, 04 Dec 2026 13:08:19 GMT</pubDate>
         </item>
     </channel>
 </rss>
