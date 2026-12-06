@@ -4,11 +4,25 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Sat, 05 Dec 2026 13:38:15 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 00:48:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[逐夢太空｜科大研仿生機器人清除太空碎片　盼2029年前完成太空驗證]]></title>
+            <link>https://www.wenweipo.com/a/202612/06/AP6b14b0fae4b028ec0196f52d.html</link>
+            <guid>https://www.wenweipo.com/a/202612/06/AP6b14b0fae4b028ec0196f52d.html</guid>
+            <pubDate>Sun, 06 Dec 2026 00:48:56 GMT</pubDate>
+            <description><![CDATA[在祖國托舉下，香港首位載荷專家黎家盈圓夢飛天，隨神舟二十三號完成任務凱旋，令全港振奮，亦帶回珍貴的第一手太空研究資訊，推動本港航天科研發展。事實上，近年香港科學家積極投入航天科技。身兼HKSREC中心主任的香港科技大學機械及航空航天工程學系教授高揚接受香港文匯報專訪時透露，其科大團隊正致力拓展具身智能機器人的航天應用。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[6號幹線今日全線通車　全段劃一收費8元及20條巴士線改道]]></title>
+            <link>https://www.wenweipo.com/a/202612/06/AP6b14a72be4b028ec0196f3f9.html</link>
+            <guid>https://www.wenweipo.com/a/202612/06/AP6b14a72be4b028ec0196f3f9.html</guid>
+            <pubDate>Sun, 06 Dec 2026 00:07:06 GMT</pubDate>
+            <description><![CDATA[中九龍繞道於今日上午7時正式通車，標誌着全長約12.5公里，貫通九龍東、九龍西及將軍澳的6號幹線全線開通。特區政府財政司司長陳茂波昨日在中九龍繞道（九龍灣段）通車儀式致辭。]]></description>
+        </item>
         <item>
             <title><![CDATA[(有片) 文匯帶你玩香港 │ 「西九聖誕2026」揭幕後人流絡繹不絕 12米巨型聖誕樹與海濱市集點亮維港冬日]]></title>
             <link>https://www.wenweipo.com/a/202612/05/AP6b1413cae4b028ec0196eb5b.html</link>
@@ -100,20 +114,6 @@
             <guid>https://www.wenweipo.com/a/202612/05/AP6b13b53ae4b028ec0196dff8.html</guid>
             <pubDate>Sat, 05 Dec 2026 06:54:48 GMT</pubDate>
             <description><![CDATA[今日(12 月 5 日)為聯合國所定之「國際義工日」，今年更是聯合國大會所訂下之「2026 國際義工年」。為作響應，嗇色園中央義工團特於今早在嗇色園黃大仙祠鳳鳴樓禮堂舉辦「義動・心動｜義工療癒・永續善意」活動。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[「STRAY KIDS」世界巡唱香港站開騷 警方嚴打「黃牛票」拘一男]]></title>
-            <link>https://www.wenweipo.com/a/202612/05/AP6b13b444e4b028ec0196dfdf.html</link>
-            <guid>https://www.wenweipo.com/a/202612/05/AP6b13b444e4b028ec0196dfdf.html</guid>
-            <pubDate>Sat, 05 Dec 2026 06:50:43 GMT</pubDate>
-            <description><![CDATA[「STRAY KIDS」世界巡迴演唱會香港站今天（5日）於啟德體育園主場館舉行。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[(有片) 大欖隧道私家車撞向鐵騎士不顧而去 六旬司機涉3宗罪被捕]]></title>
-            <link>https://www.wenweipo.com/a/202612/05/AP6b13a930e4b028ec0196de59.html</link>
-            <guid>https://www.wenweipo.com/a/202612/05/AP6b13a930e4b028ec0196de59.html</guid>
-            <pubDate>Sat, 05 Dec 2026 06:03:26 GMT</pubDate>
-            <description><![CDATA[前日（3日）下午5時30分，一輛電單車沿大欖隧道左二線往元朗方向行駛，期間一輛私家車突然由左一線越線，從後撞到電單車尾，姓曾（26歲）鐵騎士受傷倒地。私家車司機沒有停車，繼續沿大欖隧道往新界方向離去。]]></description>
         </item>
     </channel>
 </rss>

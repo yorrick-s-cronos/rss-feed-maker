@@ -4,11 +4,18 @@
         <title>Podcast AI要約｜投資・金融番組のポイント整理 — BigGo ファイナンス</title>
         <link>https://finance.biggo.jp/podcast</link>
         <description>人気の金融 Podcast を AI 要約で効率的にチェック。各エピソードの重要ポイント、市場分析、投資インサイトを素早く把握。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 15:44:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:24:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>ja</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/podcast.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[FRBは12月に利上げするのか、インフレは高止まりしているのか]]></title>
+            <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-05</link>
+            <guid>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-05</guid>
+            <pubDate>Sat, 05 Dec 2026 16:24:34 GMT</pubDate>
+            <description><![CDATA[連邦準備制度（FRB）は12月に再び利上げするのか、そしてインフレは本当に2%目標を上回ったままなのか。]]></description>
+        </item>
         <item>
             <title><![CDATA[失敗を認める上司は、より強いチームをつくるのか？]]></title>
             <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-30</link>
