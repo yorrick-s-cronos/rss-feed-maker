@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Sun, 06 Dec 2026 13:15:08 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 21:16:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[（有片）殲轟-7試飛時方向舵震落　他們拒絕跳傘帶回關鍵數據]]></title>
+            <link>https://www.wenweipo.com/a/202612/07/AP6b15d0a1e4b028ec01971071.html</link>
+            <guid>https://www.wenweipo.com/a/202612/07/AP6b15d0a1e4b028ec01971071.html</guid>
+            <pubDate>Sun, 06 Dec 2026 21:16:15 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[立法會強烈不滿和堅決反對美國聯同個別國家發表所謂中‍國人權狀況聯合聲明]]></title>
             <link>https://www.wenweipo.com/a/202612/06/AP6b155fdce4b028ec01970a12.html</link>
@@ -34,12 +40,6 @@
             <pubDate>Sun, 06 Dec 2026 07:58:21 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中國航展｜中國兵器館搶先看！突擊、防空、無人作戰全覆蓋]]></title>
-            <link>https://www.wenweipo.com/a/202612/06/AP6b15103ee4b028ec0197019a.html</link>
-            <guid>https://www.wenweipo.com/a/202612/06/AP6b15103ee4b028ec0197019a.html</guid>
-            <pubDate>Sun, 06 Dec 2026 07:35:25 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[今期「港」乜嘢｜WTT香港總決賽 拆解港乒最強後盾！體院心理專家親授抗壓秘訣 平凡人也能練出大心臟]]></title>
             <link>https://www.wenweipo.com/a/202612/06/AP6b13f17ce4b028ec0196e809.html</link>
             <guid>https://www.wenweipo.com/a/202612/06/AP6b13f17ce4b028ec0196e809.html</guid>
@@ -50,12 +50,6 @@
             <link>https://www.wenweipo.com/a/202612/06/AP6b14cd74e4b028ec0196f911.html</link>
             <guid>https://www.wenweipo.com/a/202612/06/AP6b14cd74e4b028ec0196f911.html</guid>
             <pubDate>Sun, 06 Dec 2026 02:50:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[港超新紮女隊醫：球場邊線跑出另一條賽道]]></title>
-            <link>https://www.wenweipo.com/a/202612/06/AP6b14c7cee4b028ec0196f83a.html</link>
-            <guid>https://www.wenweipo.com/a/202612/06/AP6b14c7cee4b028ec0196f83a.html</guid>
-            <pubDate>Sun, 06 Dec 2026 02:26:20 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[中九龍繞道（九龍灣段）啟用　車流大致暢順]]></title>
