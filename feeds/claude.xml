@@ -4,11 +4,17 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Bringing QuickBooks Financial Platform into Claude]]></title>
+            <link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
+            <guid>https://claude.com/resources/articles/intuit-quickbooks-in-claude</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[How Anthropic's engineers turn ideas into AI agents]]></title>
             <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
@@ -67,12 +73,6 @@
             <title><![CDATA[Turn artifacts into Mac and Windows apps]]></title>
             <link>https://claude.com/resources/articles/install-as-app</link>
             <guid>https://claude.com/resources/articles/install-as-app</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[MCP servers can now ship skills, run tasks, and more with Claude]]></title>
-            <link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
-            <guid>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</guid>
             <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
