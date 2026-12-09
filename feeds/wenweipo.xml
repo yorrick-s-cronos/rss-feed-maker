@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Tue, 08 Dec 2026 11:55:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 15:04:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[中國航展｜專家：低空對抗進入「體系化、智能化、成本優先」博弈時代]]></title>
+            <link>https://www.wenweipo.com/a/202612/08/AP6b181c79e4b028ec01974f45.html</link>
+            <guid>https://www.wenweipo.com/a/202612/08/AP6b181c79e4b028ec01974f45.html</guid>
+            <pubDate>Tue, 08 Dec 2026 15:04:23 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[（有片）航展手帳｜國產航空裝備出海　憑什麼讓買家安心？]]></title>
             <link>https://www.wenweipo.com/a/202612/08/AP6b17f030e4b028ec019749e4.html</link>
@@ -62,12 +68,6 @@
             <link>https://www.wenweipo.com/a/202612/08/AP6b176d5ce4b028ec01973953.html</link>
             <guid>https://www.wenweipo.com/a/202612/08/AP6b176d5ce4b028ec01973953.html</guid>
             <pubDate>Tue, 08 Dec 2026 02:37:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[美媒：美國回絕日本增產「愛國者」導彈請求]]></title>
-            <link>https://www.wenweipo.com/a/202612/07/AP6b16d615e4b028ec01972e59.html</link>
-            <guid>https://www.wenweipo.com/a/202612/07/AP6b16d615e4b028ec01972e59.html</guid>
-            <pubDate>Mon, 07 Dec 2026 15:51:47 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[多國嘉賓齊聚中國航展　盛讚中國航空航天發展成就]]></title>
