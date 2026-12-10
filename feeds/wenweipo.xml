@@ -4,52 +4,58 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Wed, 09 Dec 2026 09:48:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 02:38:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[立法會三讀通過《2026年醫生註冊修訂條例草案》]]></title>
+            <link>https://www.wenweipo.com/a/202612/10/AP6b1a1092e4b028ec0197802d.html</link>
+            <guid>https://www.wenweipo.com/a/202612/10/AP6b1a1092e4b028ec0197802d.html</guid>
+            <pubDate>Thu, 10 Dec 2026 02:38:10 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[（有片）「20家族」首飛畫面公開　高風險試飛課目首次披露！]]></title>
+            <link>https://www.wenweipo.com/a/202612/10/AP6b19e069e4b028ec01977924.html</link>
+            <guid>https://www.wenweipo.com/a/202612/10/AP6b19e069e4b028ec01977924.html</guid>
+            <pubDate>Wed, 09 Dec 2026 23:12:40 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[日媒曝「允許運進核武器」已被寫入日本安保戰略草案]]></title>
+            <link>https://www.wenweipo.com/a/202612/09/AP6b1974cee4b028ec0197735b.html</link>
+            <guid>https://www.wenweipo.com/a/202612/09/AP6b1974cee4b028ec0197735b.html</guid>
+            <pubDate>Wed, 09 Dec 2026 15:33:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[中國航展｜鷹擊-20導彈官宣「能打」航母 觀眾近距離感受遠程反艦威懾力量]]></title>
+            <link>https://www.wenweipo.com/a/202612/09/AP6b1973b2e4b028ec01977358.html</link>
+            <guid>https://www.wenweipo.com/a/202612/09/AP6b1973b2e4b028ec01977358.html</guid>
+            <pubDate>Wed, 09 Dec 2026 15:28:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[中國航展｜國產外貿導彈譜系曝光　多款新型導彈「首秀」]]></title>
+            <link>https://www.wenweipo.com/a/202612/09/AP6b1971bce4b028ec0197731c.html</link>
+            <guid>https://www.wenweipo.com/a/202612/09/AP6b1971bce4b028ec0197731c.html</guid>
+            <pubDate>Wed, 09 Dec 2026 15:20:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[港生走訪大灣區內地城市 考察AI應用　為未來做好準備]]></title>
+            <link>https://www.wenweipo.com/a/202612/09/AP6b196b7ae4b028ec01977287.html</link>
+            <guid>https://www.wenweipo.com/a/202612/09/AP6b196b7ae4b028ec01977287.html</guid>
+            <pubDate>Wed, 09 Dec 2026 14:53:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[外企：中國成為全球「能力中心」　加大在華投資力度]]></title>
+            <link>https://www.wenweipo.com/a/202612/09/AP6b19670ae4b028ec019771f1.html</link>
+            <guid>https://www.wenweipo.com/a/202612/09/AP6b19670ae4b028ec019771f1.html</guid>
+            <pubDate>Wed, 09 Dec 2026 14:34:48 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[特區政府舉辦中共二十屆五中全會精神宣講會]]></title>
             <link>https://www.wenweipo.com/a/202612/09/AP6b1923e4e4b028ec01976ae9.html</link>
             <guid>https://www.wenweipo.com/a/202612/09/AP6b1923e4e4b028ec01976ae9.html</guid>
             <pubDate>Wed, 09 Dec 2026 09:48:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[蔡冠深：深港優勢互補　必將推動中國黃金珠寶產業邁向「品牌強國」]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b192132e4b028ec01976aaf.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b192132e4b028ec01976aaf.html</guid>
-            <pubDate>Wed, 09 Dec 2026 09:36:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[中國航展｜「四川艦」模型首次亮相：甲板停放5架攻擊-21隱身無人機]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b19120de4b028ec01976967.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b19120de4b028ec01976967.html</guid>
-            <pubDate>Wed, 09 Dec 2026 08:32:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[（有片）中國航展專業觀眾觀展日　紅旗-19、WJ-700集中亮相]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b191142e4b028ec01976946.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b191142e4b028ec01976946.html</guid>
-            <pubDate>Wed, 09 Dec 2026 08:28:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[懶人包來了！長圖速覽：中國航展上的「大國重器」]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b190f63e4b028ec01976900.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b190f63e4b028ec01976900.html</guid>
-            <pubDate>Wed, 09 Dec 2026 08:20:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[香港Comic Con2027全面升級　海內外人氣IP陣容再擴大]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b18e610e4b028ec01976375.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b18e610e4b028ec01976375.html</guid>
-            <pubDate>Wed, 09 Dec 2026 05:24:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[文化IP打造鄉郊旅遊品牌　讓沙頭角古村被記住]]></title>
-            <link>https://www.wenweipo.com/a/202612/09/AP6b18bd53e4b028ec01975d83.html</link>
-            <guid>https://www.wenweipo.com/a/202612/09/AP6b18bd53e4b028ec01975d83.html</guid>
-            <pubDate>Wed, 09 Dec 2026 02:30:41 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[天文台總部首次於12月錄得雷暴]]></title>
@@ -62,12 +68,6 @@
             <link>https://www.wenweipo.com/a/202612/09/AP6b1816bde4b028ec01974ed3.html</link>
             <guid>https://www.wenweipo.com/a/202612/09/AP6b1816bde4b028ec01974ed3.html</guid>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[李家超：今年全年香港經濟增長可望達到百分之4.8]]></title>
-            <link>https://www.wenweipo.com/a/202612/08/AP6b179b1be4b028ec01973fb5.html</link>
-            <guid>https://www.wenweipo.com/a/202612/08/AP6b179b1be4b028ec01973fb5.html</guid>
-            <pubDate>Tue, 08 Dec 2026 05:52:25 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[New Balance Outlet特價鞋款399元  買2對或以上適用]]></title>
