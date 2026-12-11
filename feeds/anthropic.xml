@@ -4,11 +4,18 @@
         <title>Anthropic News</title>
         <link>https://www.anthropic.com/news</link>
         <description>News and announcements from Anthropic.</description>
-        <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/anthropic.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Updating the alignment and AI R&D risk assessments from our August Risk Report]]></title>
+            <link>https://www.anthropic.com/news/risk-report-updates</link>
+            <guid>https://www.anthropic.com/news/risk-report-updates</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.]]></description>
+        </item>
         <item>
             <title><![CDATA[Joint statement from Anthropic and OpenAI on recent advances in cryptography]]></title>
             <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -168,13 +175,6 @@
             <guid>https://www.anthropic.com/news/claude-frontier-academy</guid>
             <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Barclays scales Claude to upgrade operations and improve client experience]]></title>
-            <link>https://www.anthropic.com/news/barclays-scales-claude</link>
-            <guid>https://www.anthropic.com/news/barclays-scales-claude</guid>
-            <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.]]></description>
         </item>
     </channel>
 </rss>
