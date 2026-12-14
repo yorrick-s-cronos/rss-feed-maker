@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-14T00:58:06.177Z",
+  "lastSuccess": "2026-12-14T15:41:20.794Z",
   "articleCount": 11,
   "knownLinks": [
+    "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
     "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
     "https://claude.com/resources/articles/async-tools",
@@ -11,8 +12,7 @@
     "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
     "https://claude.com/resources/articles/workload-authorization-grant",
     "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-    "https://claude.dev/blog/our-prs-doubled-every-45-days/",
-    "https://claude.dev/blog/unhobbling-agent-harnesses/"
+    "https://claude.dev/blog/our-prs-doubled-every-45-days/"
   ],
   "consecutiveErrors": 0
 }

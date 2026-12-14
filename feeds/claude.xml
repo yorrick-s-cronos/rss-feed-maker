@@ -4,11 +4,17 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Don't let infrastructure slow down your agent build]]></title>
+            <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
+            <guid>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Giving defenders the advantage in the AI transition]]></title>
             <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
@@ -67,12 +73,6 @@
             <title><![CDATA[Our PRs doubled every 45 days. Here's how code review kept up.]]></title>
             <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
             <guid>https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Unhobbling agent harnesses]]></title>
-            <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
-            <guid>https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>

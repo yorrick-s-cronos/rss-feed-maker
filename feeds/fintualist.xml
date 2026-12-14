@@ -4,11 +4,17 @@
         <title>El Fintualist</title>
         <link>https://fintualist.com/chile/</link>
         <description>En Fintualist te contamos cada semana noticias interesantes e historias sobre economía, política, inversiones, ciencia, tecnología y finanzas.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 15:11:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>es</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/fintualist.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[📍 Mercados en vivo - La Fed anticipa más alzas]]></title>
+            <link>https://fintualist.com/chile/economia/mercados/actualizacion-mercado-cl/</link>
+            <guid>https://fintualist.com/chile/economia/mercados/actualizacion-mercado-cl/</guid>
+            <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[El cambio obligatorio en APV y más noticias | Fintualist 305 🗞️]]></title>
             <link>https://fintualist.com/chile/newsletters/el-cambio-obligatorio-en-apv-y-mas-noticias-fintualist-305/</link>
@@ -26,12 +32,6 @@
             <link>https://fintualist.com/chile/opinion/mis-recomendaciones-navidenas-con-buen-roi/</link>
             <guid>https://fintualist.com/chile/opinion/mis-recomendaciones-navidenas-con-buen-roi/</guid>
             <pubDate>Wed, 09 Dec 2026 14:22:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wildwood: cómo se costea la película de stop motion más grande de la historia]]></title>
-            <link>https://fintualist.com/chile/cultura/cine-series/wildwood-como-se-costea-la-pelicula-de-stop-motion-mas-grande-de-la-historia/</link>
-            <guid>https://fintualist.com/chile/cultura/cine-series/wildwood-como-se-costea-la-pelicula-de-stop-motion-mas-grande-de-la-historia/</guid>
-            <pubDate>Wed, 09 Dec 2026 12:55:06 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Por qué Warren Buffett es el GOAT]]></title>
