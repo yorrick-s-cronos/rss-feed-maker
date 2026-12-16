@@ -1,7 +1,9 @@
 {
-  "lastSuccess": "2026-12-15T12:41:38.340Z",
+  "lastSuccess": "2026-12-16T06:34:59.694Z",
   "articleCount": 11,
   "knownLinks": [
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "https://claude.com/resources/articles/salesforce-in-claude",
     "https://claude.com/resources/articles/auto-model-router",
     "https://claude.com/resources/articles/introducing-reseller-program",
     "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
@@ -10,9 +12,7 @@
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
     "https://claude.com/resources/articles/async-tools",
     "https://claude.com/resources/articles/explore-artifacts",
-    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-    "https://www.anthropic.com/research/multi-agent-governance",
-    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
   ],
   "consecutiveErrors": 0
 }
