@@ -1,7 +1,10 @@
 {
-  "lastSuccess": "2026-12-16T06:34:59.694Z",
+  "lastSuccess": "2026-12-16T17:59:02.654Z",
   "articleCount": 11,
   "knownLinks": [
+    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
     "https://claude.com/resources/articles/salesforce-in-claude",
     "https://claude.com/resources/articles/auto-model-router",
@@ -9,10 +12,7 @@
     "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
     "https://claude.com/resources/articles/make-widgets",
     "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-    "https://claude.com/resources/articles/async-tools",
-    "https://claude.com/resources/articles/explore-artifacts",
-    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
   ],
   "consecutiveErrors": 0
 }
