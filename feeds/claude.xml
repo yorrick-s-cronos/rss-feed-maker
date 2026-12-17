@@ -10,9 +10,21 @@
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers]]></title>
+            <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+            <guid>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Talk instead of type with Claude in more apps and languages]]></title>
             <link>https://claude.com/resources/articles/talk-instead-of-type</link>
             <guid>https://claude.com/resources/articles/talk-instead-of-type</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to evaluate new models: four best practices from six teams]]></title>
+            <link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+            <guid>https://claude.com/resources/articles/how-teams-evaluate-new-models</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -74,18 +86,6 @@
             <link>https://claude.com/resources/articles/introducing-reseller-program</link>
             <guid>https://claude.com/resources/articles/introducing-reseller-program</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing a model router for Claude Enterprise]]></title>
-            <link>https://claude.com/resources/articles/auto-model-router</link>
-            <guid>https://claude.com/resources/articles/auto-model-router</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Giving defenders the advantage in the AI transition]]></title>
-            <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
-            <guid>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The political economy of multi-agent governance]]></title>
