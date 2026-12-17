@@ -4,11 +4,29 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Talk instead of type with Claude in more apps and languages]]></title>
+            <link>https://claude.com/resources/articles/talk-instead-of-type</link>
+            <guid>https://claude.com/resources/articles/talk-instead-of-type</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The path to an AI-native SDLC: where and how to start]]></title>
+            <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+            <guid>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How T-Mobile uses Claude to reimagine the customer experience]]></title>
+            <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+            <guid>https://claude.com/resources/articles/how-t-mobile-uses-claude</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Let users sign up and connect to your plugin with their Claude account]]></title>
             <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
@@ -46,12 +64,6 @@
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing a model router for Claude Enterprise]]></title>
-            <link>https://claude.com/resources/articles/auto-model-router</link>
-            <guid>https://claude.com/resources/articles/auto-model-router</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Don't let infrastructure slow down your agent build]]></title>
             <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
             <guid>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
@@ -64,9 +76,9 @@
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Make your own phone widgets with Claude]]></title>
-            <link>https://claude.com/resources/articles/make-widgets</link>
-            <guid>https://claude.com/resources/articles/make-widgets</guid>
+            <title><![CDATA[Introducing a model router for Claude Enterprise]]></title>
+            <link>https://claude.com/resources/articles/auto-model-router</link>
+            <guid>https://claude.com/resources/articles/auto-model-router</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -80,12 +92,6 @@
             <link>https://www.anthropic.com/research/multi-agent-governance</link>
             <guid>https://www.anthropic.com/research/multi-agent-governance</guid>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Our PRs doubled every 45 days. Here's how code review kept up.]]></title>
-            <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
-            <guid>https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Containing AI agents with honeytokens]]></title>
@@ -128,12 +134,6 @@
             <link>https://claude.com/resources/articles/j-crew-style-advisor-with-claude</link>
             <guid>https://claude.com/resources/articles/j-crew-style-advisor-with-claude</guid>
             <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[JPMorganChase expands Claude Code to more employees across the firm]]></title>
-            <link>https://claude.com/resources/articles/jpmorganchase-expands-claude-code</link>
-            <guid>https://claude.com/resources/articles/jpmorganchase-expands-claude-code</guid>
-            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Building agents: When to fold subagents into your main agent loop]]></title>
