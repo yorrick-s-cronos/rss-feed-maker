@@ -4,22 +4,22 @@
         <title>Mekong ASEAN</title>
         <link>https://mekongasean.vn/</link>
         <description>Tạp chí điện tử MEKONG - ASEAN</description>
-        <lastBuildDate>Thu, 17 Dec 2026 07:19:21 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 10:20:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>vi</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/mekongasean.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Ra mắt Không gian đổi mới sáng tạo Việt Nam - Nhật Bản]]></title>
+            <link>https://mekongasean.vn/ra-mat-khong-gian-doi-moi-sang-tao-viet-nam-nhat-ban-63026.html</link>
+            <guid>https://mekongasean.vn/ra-mat-khong-gian-doi-moi-sang-tao-viet-nam-nhat-ban-63026.html</guid>
+            <pubDate>Thu, 17 Dec 2026 10:20:45 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Khai trương khu trưng bày sản phẩm Việt tại Malaysia]]></title>
             <link>https://mekongasean.vn/khai-truong-khu-trung-bay-san-pham-viet-tai-malaysia-62995.html</link>
             <guid>https://mekongasean.vn/khai-truong-khu-trung-bay-san-pham-viet-tai-malaysia-62995.html</guid>
             <pubDate>Thu, 17 Dec 2026 07:19:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Chuỗi bán lẻ của Điện Máy Xanh tại Indonesia đón cổ đông mới]]></title>
-            <link>https://mekongasean.vn/chuoi-ban-le-cua-dien-may-xanh-tai-indonesia-don-co-dong-moi-62999.html</link>
-            <guid>https://mekongasean.vn/chuoi-ban-le-cua-dien-may-xanh-tai-indonesia-don-co-dong-moi-62999.html</guid>
-            <pubDate>Thu, 17 Dec 2026 03:37:59 GMT</pubDate>
         </item>
     </channel>
 </rss>

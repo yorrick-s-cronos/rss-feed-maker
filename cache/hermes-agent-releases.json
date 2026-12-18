@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-18T02:22:02.680Z",
-  "articleCount": 36,
+  "lastSuccess": "2026-12-18T09:40:12.665Z",
+  "articleCount": 35,
   "knownLinks": [
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
     "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
     "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
     "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
@@ -35,9 +36,7 @@
     "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.27",
     "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.19",
     "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.18",
-    "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.16.2",
-    "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.16",
-    "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.13"
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.16.2"
   ],
   "consecutiveErrors": 0
 }
