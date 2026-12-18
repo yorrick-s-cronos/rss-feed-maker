@@ -4,11 +4,43 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Thu, 17 Dec 2026 15:56:27 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 01:55:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[天文台：下周一低見10度　高地及新界部分地區嚴寒]]></title>
+            <link>https://www.wenweipo.com/a/202612/18/AP6b24927ae4b028ec01988730.html</link>
+            <guid>https://www.wenweipo.com/a/202612/18/AP6b24927ae4b028ec01988730.html</guid>
+            <pubDate>Fri, 18 Dec 2026 01:55:05 GMT</pubDate>
+            <description><![CDATA[天文台展望，明日有幾陣雨，日間北風增強，氣溫顯著下降。星期日及星期一漸轉天晴乾燥，早晚寒冷，市區最低氣溫在10、11度左右，高地及新界部分地區嚴寒。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[香港2026之航天創新篇 | 首位航天員升空　特區政府3億推動科研發展]]></title>
+            <link>https://www.wenweipo.com/a/202612/18/AP6b248f98e4b028ec019886ee.html</link>
+            <guid>https://www.wenweipo.com/a/202612/18/AP6b248f98e4b028ec019886ee.html</guid>
+            <pubDate>Fri, 18 Dec 2026 01:42:46 GMT</pubDate>
+            <description><![CDATA[從維港之畔到400公里高空，警察出身的載荷專家黎家盈以香港首位航天員身份，隨神舟二十三號出征太空，其間與乘組在太空培育水稻、組裝「天韻相機」、為港澳學子任教「天宮課堂」。黎家盈同時以189天刷新中國女性航天員單次在軌飛行紀錄，並為乘組任務的「成績單」留下鮮活的香港印記。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[從一所到四所：北師港浸大二十年，如何寫下「一國兩制」的教育答卷？]]></title>
+            <link>https://www.wenweipo.com/a/202612/18/AP6b240b09e4b028ec01987e26.html</link>
+            <guid>https://www.wenweipo.com/a/202612/18/AP6b240b09e4b028ec01987e26.html</guid>
+            <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+            <description><![CDATA[2026年12月2日，北師香港浸會大學的新聞傳播學博士後科研流動站正式揭牌。這是內地與香港合作辦學高校中的首個新聞傳播學流動站。揭牌那天，很多人談論「首家」二字，我卻想起另一組數字：2005年，這類大學在整個國家只有一所；到2024年，變成了四所。
+
+第一所與第二所之間，隔了九年；第二所與第三所之間，隔了八年；第三所與第四所之間，只隔了兩年。
+
+九年、八年、兩年。這三個數字連起來，是一條加速的曲線。它至少提供了一個觀察的角度：從「可不可能」，到「可不可複製」，再到「要不要加快」，這中間發生了什麼，值得我們追問。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[特區政府強烈不滿和反對美國「國會及行政當局中國委員會」報告]]></title>
+            <link>https://www.wenweipo.com/a/202612/18/AP6b2479dae4b028ec019883fe.html</link>
+            <guid>https://www.wenweipo.com/a/202612/18/AP6b2479dae4b028ec019883fe.html</guid>
+            <pubDate>Fri, 18 Dec 2026 00:10:00 GMT</pubDate>
+            <description><![CDATA[香港特區政府今日（12月18日）就美國「國會及行政當局中國委員會」發表的所謂「2026年報告」，針對香港特區各方面情況的失實詆毀和污衊抹黑，表示強烈譴責，並必須嚴厲直斥其非。]]></description>
+        </item>
         <item>
             <title><![CDATA[藍十字保險電腦系統遭受網絡攻擊 暫無資料外洩 暫停電子平台服務至確認安全]]></title>
             <link>https://www.wenweipo.com/a/202612/17/AP6b24062ce4b028ec01987ddc.html</link>
@@ -85,34 +117,6 @@
             <guid>https://www.wenweipo.com/a/202612/17/AP6b23b6d8e4b028ec01987764.html</guid>
             <pubDate>Thu, 17 Dec 2026 10:17:59 GMT</pubDate>
             <description><![CDATA[僱員再培訓局將升格為技能提升局。為配合《2026 年施政報告》推動全民AI培訓及回應「產業AI化」的趨勢，技能提升局明年4月將推出首個重點項目「AI 技能提升計劃」，為本地勞動人口提供聚焦職場應用的AI培訓。計劃為期18個月，局方將就計劃提供約100項課程，整項計劃預計惠及最少4萬名僱員。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[冷鋒周六殺到氣溫下降 本港市區下周一低見10度 衞生署提醒市民預防流感及其他呼吸道疾病]]></title>
-            <link>https://www.wenweipo.com/a/202612/17/AP6b23b016e4b028ec01987709.html</link>
-            <guid>https://www.wenweipo.com/a/202612/17/AP6b23b016e4b028ec01987709.html</guid>
-            <pubDate>Thu, 17 Dec 2026 09:49:07 GMT</pubDate>
-            <description><![CDATA[東北季候風會繼續影響廣東沿岸，同時一道廣闊雲帶會為該區帶來幾陣雨。香港天文台預料一道冷鋒會在周六橫過華南沿岸，該區氣溫顯著下降及有雨。受隨後的強烈冬季季候風影響，下周初華南寒冷、天晴及乾燥。聖誕及新年假期將至，衞生署衞生防護中心昨提醒市民，不論是留港或到外遊，要時刻注意個人、食物及環境衞生，以預防各種在冬季較常見或與旅遊相關的傳染病。由於本港和全球多處地區流感活躍程度均處於較高水平，仍未接種本年度季節性流感疫苗的市民，應盡快接種。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[聖誕慈善 京東邀全港市民跑5公里換京東跑步雞]]></title>
-            <link>https://www.wenweipo.com/a/202612/17/AP6b23af76e4b028ec019876df.html</link>
-            <guid>https://www.wenweipo.com/a/202612/17/AP6b23af76e4b028ec019876df.html</guid>
-            <pubDate>Thu, 17 Dec 2026 09:46:28 GMT</pubDate>
-            <description><![CDATA[京東邀全港市民跑5公里換京東跑步雞]]></description>
-        </item>
-        <item>
-            <title><![CDATA[聖誕及新年假期將至 流感活躍程度持續上升 衞生署呼籲市民接種疫苗]]></title>
-            <link>https://www.wenweipo.com/a/202612/17/AP6b23aea6e4b028ec019876c9.html</link>
-            <guid>https://www.wenweipo.com/a/202612/17/AP6b23aea6e4b028ec019876c9.html</guid>
-            <pubDate>Thu, 17 Dec 2026 09:43:00 GMT</pubDate>
-            <description><![CDATA[聖誕及新年假期將至，衞生署衞生防護中心昨提醒市民，不論是留港或到外遊，要時刻注意個人、食物及環境衞生，以預防各種在冬季較常見或與旅遊相關的傳染病。由於本港和全球多處地區流感活躍程度均處於較高水平，仍未接種本年度季節性流感疫苗的市民，應盡快接種。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[戒毒成功30年 72歲腦退化症父親急尋子女：盼記憶仍在時一起慶生]]></title>
-            <link>https://www.wenweipo.com/a/202612/17/AP6b23ad4fe4b028ec019876b4.html</link>
-            <guid>https://www.wenweipo.com/a/202612/17/AP6b23ad4fe4b028ec019876b4.html</guid>
-            <pubDate>Thu, 17 Dec 2026 09:37:00 GMT</pubDate>
-            <description><![CDATA[香港紅十字會尋人服務迎來第75周年，75年來該服務累計處理逾33,000宗尋人個案，有人與家人失散半世紀後終獲團圓，有人失散逾30載仍未圓夢。香港紅十字會於今日（17日）發出尋人呼籲，期盼為一位父親找到與子女團圓的希望。]]></description>
         </item>
     </channel>
 </rss>
