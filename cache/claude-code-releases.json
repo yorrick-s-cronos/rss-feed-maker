@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-18T16:16:31.197Z",
+  "lastSuccess": "2026-12-18T20:37:35.241Z",
   "articleCount": 50,
   "knownLinks": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
@@ -50,8 +51,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.296",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.295",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.294",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.293"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.294"
   ],
   "consecutiveErrors": 0
 }

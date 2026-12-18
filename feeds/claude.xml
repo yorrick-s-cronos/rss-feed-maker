@@ -10,6 +10,18 @@
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Seven security projects for defenders to start now]]></title>
+            <link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+            <guid>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Salesforce’s Meir Amiel on why safeguards belong in architecture]]></title>
+            <link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
+            <guid>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Morgan Stanley works with Claude to investigate financial differences and help fund administration]]></title>
             <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
             <guid>https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
@@ -82,12 +94,6 @@
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Don't let infrastructure slow down your agent build]]></title>
-            <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
-            <guid>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Introducing the reseller program for the Claude Partner Network]]></title>
             <link>https://claude.com/resources/articles/introducing-reseller-program</link>
             <guid>https://claude.com/resources/articles/introducing-reseller-program</guid>
@@ -152,12 +158,6 @@
             <link>https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</link>
             <guid>https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</guid>
             <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases]]></title>
-            <link>https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</link>
-            <guid>https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</guid>
-            <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
