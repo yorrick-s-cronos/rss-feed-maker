@@ -4,11 +4,18 @@
         <title>Podcast AI要約｜投資・金融番組のポイント整理 — BigGo ファイナンス</title>
         <link>https://finance.biggo.jp/podcast</link>
         <description>人気の金融 Podcast を AI 要約で効率的にチェック。各エピソードの重要ポイント、市場分析、投資インサイトを素早く把握。</description>
-        <lastBuildDate>Sat, 12 Dec 2026 17:44:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:57:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>ja</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/podcast.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AIは12〜24か月以内に楕円曲線暗号を破れるのか？]]></title>
+            <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19</link>
+            <guid>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19</guid>
+            <pubDate>Sat, 19 Dec 2026 16:57:29 GMT</pubDate>
+            <description><![CDATA[AIによる数学が、広く使われている楕円曲線暗号を12〜24か月以内に事実上破れるようにするのか。そして、その曖昧な警告は無謀な警鐘だったのか、今すぐ移行すべきという真剣な呼びかけだったのか。]]></description>
+        </item>
         <item>
             <title><![CDATA[エヌビディアの中国向け半導体問題は、本当の結果を招くのか？]]></title>
             <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-12</link>
