@@ -4,11 +4,53 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Sun, 20 Dec 2026 00:55:52 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 05:55:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[(有片) 運輸署：汀九橋智慧公路結合AI技術 識別事故需時大減近九成]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b276de1e4b028ec0198cd22.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b276de1e4b028ec0198cd22.html</guid>
+            <pubDate>Sun, 20 Dec 2026 05:55:43 GMT</pubDate>
+            <description><![CDATA[運輸署今日（20日）表示，汀九橋南行線智慧公路自2024年12月底起啟用，至今運作暢順，最近亦再次發揮功效，大幅紓緩交通擠塞。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[東涌沙田兩車禍 揭男女司機酒測超標近3倍 俱涉酒駕被捕]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b27674fe4b028ec0198cc9b.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b27674fe4b028ec0198cc9b.html</guid>
+            <pubDate>Sun, 20 Dec 2026 05:27:41 GMT</pubDate>
+            <description><![CDATA[警方昨日（19日）先後接獲兩宗報案，分別指有兩輛私家車在東涌和沙田撞向另一輛私家車，其中一宗案件亦涉及政府財物損毁。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[西貢大網仔路兩車迎撼 3人輕傷]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b276460e4b028ec0198cc6f.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b276460e4b028ec0198cc6f.html</guid>
+            <pubDate>Sun, 20 Dec 2026 05:15:11 GMT</pubDate>
+            <description><![CDATA[今日（20日）上午9時41分，兩輛私家車沿西貢大網仔路行駛，當駛至近大網仔燒烤區三號場對開，有司機懷疑收掣不及，導致兩車迎頭相撞。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[天文台：香港今晚明早寒冷市區最低9度左右　新界部分地區嚴寒]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b275814e4b028ec0198ca7a.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b275814e4b028ec0198ca7a.html</guid>
+            <pubDate>Sun, 20 Dec 2026 04:22:42 GMT</pubDate>
+            <description><![CDATA[天文台今日（20日）11時45分發出特別天氣提示，指受強烈冬季季候風影響，本港風勢頗大。今晚及明早天氣寒冷，市區最低氣溫在9度左右，新界部分地區嚴寒，高地氣溫更會接近冰點，市民請注意保暖，並關顧長者及慢性病患者。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[酒牌局12·22舉行會議　討論一宗酒牌轉讓及續期申請]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b275665e4b028ec0198ca53.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b275665e4b028ec0198ca53.html</guid>
+            <pubDate>Sun, 20 Dec 2026 04:15:31 GMT</pubDate>
+            <description><![CDATA[酒牌局星期二（12月22日）舉行會議，討論一宗酒牌（附加酒吧批註）轉讓及續期申請。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[香港M+董事局主席龐建貽：一座博物館與一杯佳釀的「不謀而合」]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b27465de4b028ec0198c7c7.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b27465de4b028ec0198c7c7.html</guid>
+            <pubDate>Sun, 20 Dec 2026 03:07:08 GMT</pubDate>
+            <description><![CDATA[11月的香港，盛事不斷。西九文化區M+博物館迎來開館5周年，世界各地的收藏家、策展人和藝術機構負責人紛至沓來；香港國際美酒展吸引了來自20多個國家和地區的酒莊代表與買家。]]></description>
+        </item>
         <item>
             <title><![CDATA[（有片）文匯獨家丨張杰啟德限定生日場：歲月沉澱　感受日常的「留白」]]></title>
             <link>https://www.wenweipo.com/a/202612/20/AP6b272799e4b028ec0198c3b0.html</link>
@@ -64,55 +106,6 @@
             <guid>https://www.wenweipo.com/a/202612/19/AP6b267dfee4b028ec0198b952.html</guid>
             <pubDate>Sat, 19 Dec 2026 12:52:13 GMT</pubDate>
             <description><![CDATA[警方昨日（18日）接獲報案，指有一輛私家車在大嶼山南一條無名路切線時撞向另一輛私家車。新界南總區交通部調查及支援組人員接報到場，經初步調查，一名44歲的外籍女司機未能通過酒精呼氣測試，涉嫌「酒後駕駛」及「不小心駕駛」被捕，她現正被扣留調查。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[（有片）文匯帶你玩香港 │啟德Merry Balloon Park開鑼　五大巨型IP氣球＋攤位遊戲吸引親子打卡]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b267b0ae4b028ec0198b91b.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b267b0ae4b028ec0198b91b.html</guid>
-            <pubDate>Sat, 19 Dec 2026 12:39:38 GMT</pubDate>
-            <description><![CDATA[「Merry Balloon Park大型IP氣球市集」昨日起至12月27日於啟德體育園東營舉行，現場設有五大巨型IP氣球展示區，相當吸睛；場內另設攤位遊戲、文創市集、限定商品店及巨型蹦床。記者昨日到市集探路，見到不少市民趁周末入場，巨型氣球成為打卡必到位，遊戲區及限定商品店亦人氣高企，笑聲此起彼落，氣氛非常熱鬧。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[光纖造福全人類　香港各界舉辦活動紀念「光纖之父」高錕]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b2674fae4b028ec0198b892.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b2674fae4b028ec0198b892.html</guid>
-            <pubDate>Sat, 19 Dec 2026 12:13:44 GMT</pubDate>
-            <description><![CDATA[「60 Years+ 光纖發明60周年暨感謝高錕教授啟動禮」在香港科學園高錕會議中心舉行，紀念已故「光纖之父」、香港中文大學前校長高錕提出光纖高速通訊理論60周年。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[(有片) 香港醫護義工冒死赴戰區 書寫人道光輝 戰地醫生：「因為有經驗，更要去危險的地方！」]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b2500a1e4b028ec019897bf.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b2500a1e4b028ec019897bf.html</guid>
-            <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[「因為我們有經驗，所以要去更危險的地方，確保一直有人願意前往戰區進行人道救援。」過去20多年，一批又一批香港義工醫護，明知山有虎，偏向虎山行。加沙、也門、南蘇丹等多地近年戰火連天，醫療崩潰、藥箱空了、血庫見底，傷者一個接一個抬進來，他們想的，是能救一個是一個，不是不怕死，而是選擇了不怕。除了醫療救治，他們亦肩負培訓當地醫護的使命，年年月月，書寫屬於香港人的人道關懷。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[「傳承啓智 孫中山先生誕辰160周年」親子問答比賽頒獎禮]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b266161e4b028ec0198b75c.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b266161e4b028ec0198b75c.html</guid>
-            <pubDate>Sat, 19 Dec 2026 10:50:07 GMT</pubDate>
-            <description><![CDATA[為紀念孫中山先生誕辰160周年，民政及青年事務局（民青局）及公民教育委員會合辦「傳承啓智　孫中山先生誕辰160周年」親子問答比賽，並於今日（19日）舉行準決賽和決賽暨頒獎禮。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[黃永光：要以開放的視野迎接新機遇]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b265d17e4b028ec0198b6e2.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b265d17e4b028ec0198b6e2.html</guid>
-            <pubDate>Sat, 19 Dec 2026 10:31:49 GMT</pubDate>
-            <description><![CDATA[佳節臨近，在迎接充滿機遇的新一年之際，我謹此衷心感謝各位同事過去一年的努力與貢獻，尤其感謝前線同事一直秉持專業，提供優質服務。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[南區各界聯會第十五届理事會就職 陳南坡任理事長]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b265aebe4b028ec0198b681.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b265aebe4b028ec0198b681.html</guid>
-            <pubDate>Sat, 19 Dec 2026 10:22:35 GMT</pubDate>
-            <description><![CDATA[香港南區各界聯會成立34周年暨第十五届理事會就職典禮今日舉行，陳南坡連任理事長。特區政府民政及青年事務局局長麥美娟出席主禮。她致辭時表示，明年是香港特區成立30周年，期望南區各界慶典委員會和特區政府攜手合作，共同辦好南區慶回歸和慶國慶的盛事，表達對國富家強的美好祝願，加強市民的國民身份認同。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[民政事務總署已開放18間臨時避寒中心]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b265680e4b028ec0198b5ff.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b265680e4b028ec0198b5ff.html</guid>
-            <pubDate>Sat, 19 Dec 2026 10:03:42 GMT</pubDate>
-            <description><![CDATA[民政事務總署今日（19日）已在各區開放共18間臨時避寒中心，供有需要的市民避寒。中心會於寒冷天氣警告持續生效期間繼續開放。]]></description>
         </item>
     </channel>
 </rss>
