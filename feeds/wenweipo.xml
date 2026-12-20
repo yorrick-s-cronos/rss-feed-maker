@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Sat, 19 Dec 2026 15:47:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 00:21:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[橫琴粵澳深度合作區成立五周年：每6家企業就有1家具「澳門基因」]]></title>
+            <link>https://www.wenweipo.com/a/202612/20/AP6b271f8ee4b028ec0198c278.html</link>
+            <guid>https://www.wenweipo.com/a/202612/20/AP6b271f8ee4b028ec0198c278.html</guid>
+            <pubDate>Sun, 20 Dec 2026 00:21:32 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[粵港澳科普機構攜手推進灣區科普研學服務規範]]></title>
             <link>https://www.wenweipo.com/a/202612/19/AP6b26a70fe4b028ec0198bd04.html</link>
@@ -20,12 +26,6 @@
             <link>https://www.wenweipo.com/a/202612/19/AP6b26a578e4b028ec0198bd00.html</link>
             <guid>https://www.wenweipo.com/a/202612/19/AP6b26a578e4b028ec0198bd00.html</guid>
             <pubDate>Sat, 19 Dec 2026 15:40:39 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2026首屆粵港澳大灣區（深圳）武術公開賽在龍華啟幕]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b26a454e4b028ec0198bcea.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b26a454e4b028ec0198bcea.html</guid>
-            <pubDate>Sat, 19 Dec 2026 15:35:46 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[日本新版「安保三文件」引發國際社會堅決反對和強烈抗議]]></title>
@@ -56,12 +56,6 @@
             <link>https://www.wenweipo.com/a/202612/19/AP6b262db9e4b028ec0198b162.html</link>
             <guid>https://www.wenweipo.com/a/202612/19/AP6b262db9e4b028ec0198b162.html</guid>
             <pubDate>Sat, 19 Dec 2026 07:09:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[港鐵今日起加強東鐵綫港島綫班次 平安夜除夕大部分路綫通宵行駛]]></title>
-            <link>https://www.wenweipo.com/a/202612/19/AP6b261da2e4b028ec0198b009.html</link>
-            <guid>https://www.wenweipo.com/a/202612/19/AP6b261da2e4b028ec0198b009.html</guid>
-            <pubDate>Sat, 19 Dec 2026 06:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）今期「港」乜嘢 | 無懼 One Size 標籤！銅鑼灣 Brandy Melville（BM）究竟藏着哪些讓女生着迷的魅力？]]></title>
