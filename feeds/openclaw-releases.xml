@@ -4,11 +4,77 @@
         <title>OpenClaw Releases</title>
         <link>https://github.com/openclaw/openclaw/releases</link>
         <description>GitHub releases for OpenClaw - AI assistant framework</description>
-        <lastBuildDate>Mon, 21 Dec 2026 08:31:10 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 11:27:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/openclaw-releases.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[openclaw 2026.12.17]]></title>
+            <link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.17</link>
+            <guid>https://github.com/openclaw/openclaw/releases/tag/v2026.12.17</guid>
+            <pubDate>Mon, 21 Dec 2026 11:27:51 GMT</pubDate>
+            <description><![CDATA[<!-- openclaw-release-publication:docs-v1 -->
+
+<h2>OpenClaw v2026.12.17</h2>
+<p>241 commits · 199 pull requests · 88 contributors</p>
+<h3>Changes included in this release</h3>
+<p>The release notes and changelog contain the same content, presented in two formats:</p>
+<ul>
+<li><a href="https://docs.openclaw.ai/releases/2026.12.17">Release notes</a> — formatted for people.</li>
+<li><a href="https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md">Changelog</a> — plain Markdown for AI agents and tools.</li>
+</ul>
+<p><a href="https://github.com/openclaw/openclaw/blob/v2026.12.17/CHANGELOG/records/2026.12.17.md">Complete contribution record</a></p>
+<h3>Thanks</h3>
+<p><a href="https://github.com/16525678">@16525678</a> <a href="https://github.com/abacha">@abacha</a> <a href="https://github.com/adapepper">@adapepper</a> <a href="https://github.com/Alix-007">@Alix-007</a> <a href="https://github.com/AMANKUMAR7777">@AMANKUMAR7777</a> <a href="https://github.com/amittell">@amittell</a> <a href="https://github.com/angristan">@angristan</a> <a href="https://github.com/anmol0b">@anmol0b</a> <a href="https://github.com/arienug20">@arienug20</a> <a href="https://github.com/beeven">@beeven</a> <a href="https://github.com/bkudiess">@bkudiess</a> <a href="https://github.com/brandon-julio-t">@brandon-julio-t</a> <a href="https://github.com/btrailor">@btrailor</a> <a href="https://github.com/cavit99">@cavit99</a> <a href="https://github.com/chachi-max">@chachi-max</a> <a href="https://github.com/clawSean">@clawSean</a> <a href="https://github.com/daierenao">@daierenao</a> <a href="https://github.com/daniel-lxs">@daniel-lxs</a> <a href="https://github.com/dolphinsboy">@dolphinsboy</a> <a href="https://github.com/DonnieFi">@DonnieFi</a> <a href="https://github.com/eleqtrizit">@eleqtrizit</a> <a href="https://github.com/etzelm">@etzelm</a> <a href="https://github.com/Farzy">@Farzy</a> <a href="https://github.com/fray-ai">@fray-ai</a> <a href="https://github.com/futuredata-me">@futuredata-me</a> <a href="https://github.com/Glob111">@Glob111</a> <a href="https://github.com/gtapps">@gtapps</a> <a href="https://github.com/huwei-xydt">@huwei-xydt</a> <a href="https://github.com/J-PC">@J-PC</a> <a href="https://github.com/Jackten">@Jackten</a> <a href="https://github.com/jalehman">@jalehman</a> <a href="https://github.com/jarnMod">@jarnMod</a> <a href="https://github.com/Jerry-Xin">@Jerry-Xin</a> <a href="https://github.com/jkf87">@jkf87</a> <a href="https://github.com/joshavant">@joshavant</a> <a href="https://github.com/kitiyeung">@kitiyeung</a> <a href="https://github.com/lakemike">@lakemike</a> <a href="https://github.com/Lee0791">@Lee0791</a> <a href="https://github.com/Leon-SK668">@Leon-SK668</a> <a href="https://github.com/LiuwqGit">@LiuwqGit</a> <a href="https://github.com/lumpenop">@lumpenop</a> <a href="https://github.com/mannietech15">@mannietech15</a> <a href="https://github.com/marcospgp">@marcospgp</a> <a href="https://github.com/marcusstair">@marcusstair</a> <a href="https://github.com/Marvinthebored">@Marvinthebored</a> <a href="https://github.com/mcaxtr">@mcaxtr</a> <a href="https://github.com/medikoo-mag">@medikoo-mag</a> <a href="https://github.com/MertBasar0">@MertBasar0</a> <a href="https://github.com/Mirr0ch1">@Mirr0ch1</a> <a href="https://github.com/mmaps">@mmaps</a> <a href="https://github.com/obviyus">@obviyus</a> <a href="https://github.com/omrihaviv">@omrihaviv</a> <a href="https://github.com/opencdave">@opencdave</a> <a href="https://github.com/PaGrom">@PaGrom</a> <a href="https://github.com/pgondhi987">@pgondhi987</a> <a href="https://github.com/pivevbeta-code">@pivevbeta-code</a> <a href="https://github.com/PollyBot13">@PollyBot13</a> <a href="https://github.com/RomneyDa">@RomneyDa</a> <a href="https://github.com/Ron-oss-alt">@Ron-oss-alt</a> <a href="https://github.com/saladinyao-cyber">@saladinyao-cyber</a> <a href="https://github.com/samueltardieu">@samueltardieu</a> <a href="https://github.com/SebTardif">@SebTardif</a> <a href="https://github.com/shad0wca7">@shad0wca7</a> <a href="https://github.com/shuisadev">@shuisadev</a> <a href="https://github.com/skidmorep">@skidmorep</a> <a href="https://github.com/spunzon">@spunzon</a> <a href="https://github.com/stealthybear">@stealthybear</a> <a href="https://github.com/steipete">@steipete</a> <a href="https://github.com/stevenlee-oai">@stevenlee-oai</a> <a href="https://github.com/SunnyShu0925">@SunnyShu0925</a> <a href="https://github.com/svenmy76">@svenmy76</a> <a href="https://github.com/sx4im">@sx4im</a> <a href="https://github.com/synapse-homeroot">@synapse-homeroot</a> <a href="https://github.com/thatsrue">@thatsrue</a> <a href="https://github.com/turutupa">@turutupa</a> <a href="https://github.com/umggcsh">@umggcsh</a> <a href="https://github.com/VACInc">@VACInc</a> <a href="https://github.com/veritasaiflows-cell">@veritasaiflows-cell</a> <a href="https://github.com/VictoryLapOps">@VictoryLapOps</a> <a href="https://github.com/vincentkoc">@vincentkoc</a> <a href="https://github.com/vinny4820">@vinny4820</a> <a href="https://github.com/vladimiraerov">@vladimiraerov</a> <a href="https://github.com/vyctorbrzezowski">@vyctorbrzezowski</a> <a href="https://github.com/wfjsw">@wfjsw</a> <a href="https://github.com/WG-Mojo">@WG-Mojo</a> <a href="https://github.com/yetval">@yetval</a> <a href="https://github.com/zhangguiping-xydt">@zhangguiping-xydt</a> <a href="https://github.com/zishuQ">@zishuQ</a></p>
+<h3>Release verification</h3>
+<ul>
+<li>npm package: <a href="https://www.npmjs.com/package/openclaw/v/2026.12.17">https://www.npmjs.com/package/openclaw/v/2026.12.17</a></li>
+<li>registry tarball: <a href="https://registry.npmjs.org/openclaw/-/openclaw-2026.12.17.tgz">https://registry.npmjs.org/openclaw/-/openclaw-2026.12.17.tgz</a></li>
+<li>integrity: <code>sha512-UnEfFQuaYms7DV8h7JqOp11KeHwE+UB/4SQ9OhVjkpTs9ENOcRTYL5CMfA9urCJ8zCv7ymj174O63U52RzyXJg==</code></li>
+<li>release SHA: <code>db01929db97d6f868691ec17d4c3dd99125ca9da</code></li>
+<li>full release CI report: <a href="https://github.com/openclaw/releases/blob/main/evidence/2026.12.17/release-evidence.md">https://github.com/openclaw/releases/blob/main/evidence/2026.12.17/release-evidence.md</a></li>
+<li>release publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50771996371">https://github.com/openclaw/openclaw/actions/runs/50771996371</a></li>
+<li>npm preflight: <a href="https://github.com/openclaw/openclaw/actions/runs/50745598632">https://github.com/openclaw/openclaw/actions/runs/50745598632</a></li>
+<li>full release validation: <a href="https://github.com/openclaw/openclaw/actions/runs/50765769061">https://github.com/openclaw/openclaw/actions/runs/50765769061</a></li>
+<li>plugin npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50773847349">https://github.com/openclaw/openclaw/actions/runs/50773847349</a></li>
+<li>ClawHub registry update: independent publication; see the release publish run summary for its status.</li>
+<li>OpenClaw npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50776668982">https://github.com/openclaw/openclaw/actions/runs/50776668982</a></li>
+<li>npm Telegram beta E2E: not supplied</li>
+<li>Android APK: skipped — Android releases are independent of Gateway releases.</li>
+</ul>
+]]></description>
+            <content:encoded><![CDATA[<!-- openclaw-release-publication:docs-v1 -->
+
+<h2>OpenClaw v2026.12.17</h2>
+<p>241 commits · 199 pull requests · 88 contributors</p>
+<h3>Changes included in this release</h3>
+<p>The release notes and changelog contain the same content, presented in two formats:</p>
+<ul>
+<li><a href="https://docs.openclaw.ai/releases/2026.12.17">Release notes</a> — formatted for people.</li>
+<li><a href="https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md">Changelog</a> — plain Markdown for AI agents and tools.</li>
+</ul>
+<p><a href="https://github.com/openclaw/openclaw/blob/v2026.12.17/CHANGELOG/records/2026.12.17.md">Complete contribution record</a></p>
+<h3>Thanks</h3>
+<p><a href="https://github.com/16525678">@16525678</a> <a href="https://github.com/abacha">@abacha</a> <a href="https://github.com/adapepper">@adapepper</a> <a href="https://github.com/Alix-007">@Alix-007</a> <a href="https://github.com/AMANKUMAR7777">@AMANKUMAR7777</a> <a href="https://github.com/amittell">@amittell</a> <a href="https://github.com/angristan">@angristan</a> <a href="https://github.com/anmol0b">@anmol0b</a> <a href="https://github.com/arienug20">@arienug20</a> <a href="https://github.com/beeven">@beeven</a> <a href="https://github.com/bkudiess">@bkudiess</a> <a href="https://github.com/brandon-julio-t">@brandon-julio-t</a> <a href="https://github.com/btrailor">@btrailor</a> <a href="https://github.com/cavit99">@cavit99</a> <a href="https://github.com/chachi-max">@chachi-max</a> <a href="https://github.com/clawSean">@clawSean</a> <a href="https://github.com/daierenao">@daierenao</a> <a href="https://github.com/daniel-lxs">@daniel-lxs</a> <a href="https://github.com/dolphinsboy">@dolphinsboy</a> <a href="https://github.com/DonnieFi">@DonnieFi</a> <a href="https://github.com/eleqtrizit">@eleqtrizit</a> <a href="https://github.com/etzelm">@etzelm</a> <a href="https://github.com/Farzy">@Farzy</a> <a href="https://github.com/fray-ai">@fray-ai</a> <a href="https://github.com/futuredata-me">@futuredata-me</a> <a href="https://github.com/Glob111">@Glob111</a> <a href="https://github.com/gtapps">@gtapps</a> <a href="https://github.com/huwei-xydt">@huwei-xydt</a> <a href="https://github.com/J-PC">@J-PC</a> <a href="https://github.com/Jackten">@Jackten</a> <a href="https://github.com/jalehman">@jalehman</a> <a href="https://github.com/jarnMod">@jarnMod</a> <a href="https://github.com/Jerry-Xin">@Jerry-Xin</a> <a href="https://github.com/jkf87">@jkf87</a> <a href="https://github.com/joshavant">@joshavant</a> <a href="https://github.com/kitiyeung">@kitiyeung</a> <a href="https://github.com/lakemike">@lakemike</a> <a href="https://github.com/Lee0791">@Lee0791</a> <a href="https://github.com/Leon-SK668">@Leon-SK668</a> <a href="https://github.com/LiuwqGit">@LiuwqGit</a> <a href="https://github.com/lumpenop">@lumpenop</a> <a href="https://github.com/mannietech15">@mannietech15</a> <a href="https://github.com/marcospgp">@marcospgp</a> <a href="https://github.com/marcusstair">@marcusstair</a> <a href="https://github.com/Marvinthebored">@Marvinthebored</a> <a href="https://github.com/mcaxtr">@mcaxtr</a> <a href="https://github.com/medikoo-mag">@medikoo-mag</a> <a href="https://github.com/MertBasar0">@MertBasar0</a> <a href="https://github.com/Mirr0ch1">@Mirr0ch1</a> <a href="https://github.com/mmaps">@mmaps</a> <a href="https://github.com/obviyus">@obviyus</a> <a href="https://github.com/omrihaviv">@omrihaviv</a> <a href="https://github.com/opencdave">@opencdave</a> <a href="https://github.com/PaGrom">@PaGrom</a> <a href="https://github.com/pgondhi987">@pgondhi987</a> <a href="https://github.com/pivevbeta-code">@pivevbeta-code</a> <a href="https://github.com/PollyBot13">@PollyBot13</a> <a href="https://github.com/RomneyDa">@RomneyDa</a> <a href="https://github.com/Ron-oss-alt">@Ron-oss-alt</a> <a href="https://github.com/saladinyao-cyber">@saladinyao-cyber</a> <a href="https://github.com/samueltardieu">@samueltardieu</a> <a href="https://github.com/SebTardif">@SebTardif</a> <a href="https://github.com/shad0wca7">@shad0wca7</a> <a href="https://github.com/shuisadev">@shuisadev</a> <a href="https://github.com/skidmorep">@skidmorep</a> <a href="https://github.com/spunzon">@spunzon</a> <a href="https://github.com/stealthybear">@stealthybear</a> <a href="https://github.com/steipete">@steipete</a> <a href="https://github.com/stevenlee-oai">@stevenlee-oai</a> <a href="https://github.com/SunnyShu0925">@SunnyShu0925</a> <a href="https://github.com/svenmy76">@svenmy76</a> <a href="https://github.com/sx4im">@sx4im</a> <a href="https://github.com/synapse-homeroot">@synapse-homeroot</a> <a href="https://github.com/thatsrue">@thatsrue</a> <a href="https://github.com/turutupa">@turutupa</a> <a href="https://github.com/umggcsh">@umggcsh</a> <a href="https://github.com/VACInc">@VACInc</a> <a href="https://github.com/veritasaiflows-cell">@veritasaiflows-cell</a> <a href="https://github.com/VictoryLapOps">@VictoryLapOps</a> <a href="https://github.com/vincentkoc">@vincentkoc</a> <a href="https://github.com/vinny4820">@vinny4820</a> <a href="https://github.com/vladimiraerov">@vladimiraerov</a> <a href="https://github.com/vyctorbrzezowski">@vyctorbrzezowski</a> <a href="https://github.com/wfjsw">@wfjsw</a> <a href="https://github.com/WG-Mojo">@WG-Mojo</a> <a href="https://github.com/yetval">@yetval</a> <a href="https://github.com/zhangguiping-xydt">@zhangguiping-xydt</a> <a href="https://github.com/zishuQ">@zishuQ</a></p>
+<h3>Release verification</h3>
+<ul>
+<li>npm package: <a href="https://www.npmjs.com/package/openclaw/v/2026.12.17">https://www.npmjs.com/package/openclaw/v/2026.12.17</a></li>
+<li>registry tarball: <a href="https://registry.npmjs.org/openclaw/-/openclaw-2026.12.17.tgz">https://registry.npmjs.org/openclaw/-/openclaw-2026.12.17.tgz</a></li>
+<li>integrity: <code>sha512-UnEfFQuaYms7DV8h7JqOp11KeHwE+UB/4SQ9OhVjkpTs9ENOcRTYL5CMfA9urCJ8zCv7ymj174O63U52RzyXJg==</code></li>
+<li>release SHA: <code>db01929db97d6f868691ec17d4c3dd99125ca9da</code></li>
+<li>full release CI report: <a href="https://github.com/openclaw/releases/blob/main/evidence/2026.12.17/release-evidence.md">https://github.com/openclaw/releases/blob/main/evidence/2026.12.17/release-evidence.md</a></li>
+<li>release publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50771996371">https://github.com/openclaw/openclaw/actions/runs/50771996371</a></li>
+<li>npm preflight: <a href="https://github.com/openclaw/openclaw/actions/runs/50745598632">https://github.com/openclaw/openclaw/actions/runs/50745598632</a></li>
+<li>full release validation: <a href="https://github.com/openclaw/openclaw/actions/runs/50765769061">https://github.com/openclaw/openclaw/actions/runs/50765769061</a></li>
+<li>plugin npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50773847349">https://github.com/openclaw/openclaw/actions/runs/50773847349</a></li>
+<li>ClawHub registry update: independent publication; see the release publish run summary for its status.</li>
+<li>OpenClaw npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/50776668982">https://github.com/openclaw/openclaw/actions/runs/50776668982</a></li>
+<li>npm Telegram beta E2E: not supplied</li>
+<li>Android APK: skipped — Android releases are independent of Gateway releases.</li>
+</ul>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[openclaw 2026.12.18-beta.3]]></title>
             <link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3</link>
@@ -27133,200 +27199,6 @@ Not noted for v2026.12.12-beta.1 8ead9fcf88694d51eb83915ca1e7492e075f6c34: repai
 <li>plugin npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44553664041">https://github.com/openclaw/openclaw/actions/runs/44553664041</a></li>
 <li>ClawHub registry update: independent publication; see the release publish run summary for its status.</li>
 <li>OpenClaw npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44539783921/attempts/1">https://github.com/openclaw/openclaw/actions/runs/44539783921/attempts/1</a></li>
-<li>npm Telegram beta E2E: not supplied</li>
-</ul>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[openclaw 2026.10.33]]></title>
-            <link>https://github.com/openclaw/openclaw/releases/tag/v2026.10.33</link>
-            <guid>https://github.com/openclaw/openclaw/releases/tag/v2026.10.33</guid>
-            <pubDate>Wed, 18 Nov 2026 04:15:53 GMT</pubDate>
-            <description><![CDATA[<p>This is a gateway-only <code>extended-stable</code> release, which is our current equivalent to LTS. This release is OpenClaw from the end of October 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is <a href="https://github.com/openclaw/openclaw/releases#release-v2026.11.5">2026.11.5</a></p>
-<h2>2026.10.33</h2>
-<p>This extended-stable release brings cumulative Gateway and core-plugin improvements since 2026.9.37, plus the selected maintenance fixes on the approved 2026.11.4 product baseline. Distribution covers the core npm package, matching official npm plugins, and Gateway Docker images; native-app releases are not included.</p>
-<h3>Highlights</h3>
-<ul>
-<li>Long conversations and large session stores use bounded export and recovery work, reducing out-of-memory failures during chat, memory export, Doctor repair, and Gateway startup. (#194066, #196158, #195459, #196480, #176737, #181289) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @ericcaiwx-star, @obviyus, @garrytan, and @oxen-horse.</li>
-<li>Interrupted updates recover when their executor dies instead of leaving the Gateway stuck offline, while version-skew checks protect state still used by an installed service. (#181695, #186971, #187819) Authored by @steipete. Thanks @RomneyDa, @PonySlayer28, @tomdailey55, @jalehman, @fuller-stack-dev, and @vincentkoc.</li>
-<li>Replies survive more restart and reconnect paths, preserving original prompts, recovering Telegram responses, and avoiding lost WhatsApp replies or skipped Signal messages. (#187157, #195400, #168778, #187667) Thanks @shakkernerd, @jason-allen-oneal, @mcaxtr, @HermanZeng, and @obviyus.</li>
-<li>Shared-session privacy is stronger: Side chat stays private to its viewer, internal model prompts stay out of displayed output, and compaction redacts credentials in quoted summaries. (#185390, #173460, #197349) Authored by @steipete. Thanks @Satoshi-Kusumoto, @RomneyDa, @zhangguiping-xydt, @Patrick-Erichsen, and @obviyus.</li>
-<li>Automations can react to polled conditions and MCP events, run repeatable scripts, and use explicitly allowed MCP servers. (#101195, #165399, #160996, #160995) Authored by @steipete. Thanks @obviyus.</li>
-<li>Installed skills can be searched and read on demand, helping agents find relevant instructions without putting every installed skill into the prompt. (#158089, #158090, #158091, #160538) Authored by @steipete. Thanks @RomneyDa and @vincentkoc.</li>
-<li>Sessions can import existing Claude Code or Codex transcripts and move between local and cloud environments, with repository recipes and clearer cloud-startup progress. (#161955, #171690, #170862, #170895) Authored by @steipete. Thanks @joshavant and @RomneyDa.</li>
-</ul>
-<h3>Additional maintenance fixes</h3>
-<ul>
-<li>Provider continuity: preserve server compaction checkpoints across credential or model changes on the same provider API and endpoint, avoiding unnecessary history replay. (#200063, #200208) Thanks @obviyus.</li>
-<li>macOS installation: preserve the controlling terminal during shell installation so onboarding can install plugins without detached Node subprocesses aborting. (#200247) Thanks @miguelbranco80.</li>
-<li>Update recovery: record successful Gateway startup writes for the next Doctor run without accepting changes that predate startup. (#200260) Thanks @RomneyDa.</li>
-<li>Existing device folders: recognize models using the implicit OpenClaw runtime without turning that default into an explicit session override. (#190065) Thanks @obviyus.</li>
-<li>Plugin compatibility: retain the signed 2026.11.4 source baseline as this release&#39;s compatibility identity without changing its displayed version or lowering plugin API requirements. (#200302) Thanks @RomneyDa.</li>
-</ul>
-<h3>Changes</h3>
-<ul>
-<li>Session organization: snooze conversations, choose a custom wake time, and explicitly organize or archive nested conversations. (#161960, #171255, #168076) Authored by @steipete. Thanks @jacobtomlinson.</li>
-<li>Session context: show task progress in Details, indicate when a chat is waiting on helpers, and open the Subagents panel from the chat&#39;s helper count. (#161674, #164190, #166142) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @vyctorbrzezowski, and @shakkernerd.</li>
-<li>Shared conversations: add emoji reactions to prompts and replies and configure when sessions may send or receive messages. (#161053, #162316) Authored by @steipete.</li>
-<li>Workspace placement: start sessions in existing folders on paired devices or select hosted workspaces when creating sessions. (#169722, #168259) Authored by @steipete. Thanks @obviyus.</li>
-<li>First-run setup: automatically choose inference and offer optional memory-embedding setup, including non-interactive embedding-only local setup. (#169628, #163693, #170153) Authored by @steipete. Thanks @PollyBot13 and @dh-js.</li>
-<li>Memory providers: use a provider-neutral memory runtime with host-resolved audiences and provider-owned pre-compaction flushes. (#162175, #162176, #162177) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, and @jalehman.</li>
-<li>Context management: use provider-native compaction on supported OpenAI and Anthropic API-key routes, server-side compaction for ChatGPT sign-in sessions, and model fallback after context-overflow recovery. (#168164, #168401, #170141) Authored by @steipete. Thanks @joshavant, @RomneyDa, @ceckert, @obviyus, @goslingmanagment, @dmsrg399, @aniketkrs, and @amirarenco-create.</li>
-<li>Model setup: support endpoint-resolved custom aliases, show provider recommendations first, and display active authentication subscription blocks. (#170009, #167370, #133087) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @xyrolle, @Leon-SK668, and @vincentkoc.</li>
-<li>Provider integrations: add Particle and Muse Code runtime support, including Muse sign-in through Model Setup. (#187135, #170487, #171526) Authored by @steipete. Thanks @RomneyDa and @obviyus.</li>
-<li>Voice calls: add per-call briefs, reports, live steering, callbacks, and voicemail detection; OpenAI realtime voice can use a custom endpoint. (#165716, #165632) Authored by @steipete. Thanks @jacobtomlinson and @mbelinky.</li>
-<li>Microsoft Teams: support multiple bot accounts. (#112811) Authored by @steipete. Thanks @jimmypuckett.</li>
-<li>X integration: add mentions, GitHub-verified repository writers, guest repository questions, and daily/monthly API cost limits. (#165138, #168071, #165354, #165351) Authored by @steipete.</li>
-<li>MCP apps: use apps across conversations and workspace files, keep an app&#39;s tool access while its view is open, and connect through a principal-bound relay. (#161747, #164496, #168233) Authored by @steipete.</li>
-<li>Plugin interfaces: let plugins dock conversations, open session panels, and supply Solid-based Control UI views. (#161957, #163428, #168408) Authored by @steipete. Thanks @jalehman.</li>
-<li>Plugin-assisted conversations: fork live context for background side questions and steer an active session through supported plugin operations. (#170146, #170152) Authored by @steipete. Thanks @RomneyDa, @ceckert, and @obviyus.</li>
-<li>Code Mode: retain store/load values across cells, replies, and restarts, and return wrapped browser observations for programmatic use. (#164086, #164833) Authored by @steipete. Thanks @RomneyDa, @alkor2000, and @potterdigital.</li>
-<li>Backups: support external-disk and Cloudflare R2 destinations and preserve PostgreSQL-backed stores through backups and updates. (#161913, #170828) Authored by @steipete. Thanks @joshavant and @RomneyDa.</li>
-<li>Database administration: add verified offline database-port operations with interrupted-port protection and replacement verification. (#170518, #171265, #171368) Authored by @steipete.</li>
-<li>Cloud environments: group environments by repository, save suggested profiles on first use, and provision verified Node toolchains. (#170892, #170875, #170796) Authored by @steipete.</li>
-<li>Control UI: customize branding and session backgrounds, play YouTube videos inline, fold code in diffs, and use terminal fonts with Nerd Font icons. (#168027, #168301, #164576, #172350, #166180) Authored by @steipete. Thanks @vyctorbrzezowski and @jacobtomlinson.</li>
-<li>Navigation and language: use a compact personal sidebar rail, return to Discord or Slack from session headers, and use Swedish localization. (#168325, #158742, #62063) Authored by @steipete. Thanks @VACInc, @Patrick-Erichsen, @yeager, and @vincentkoc.</li>
-<li>Installation: offer an opt-in pinned Bun runtime and standalone executables. (#168832, #172384) Authored by @steipete.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Update recovery: reclaim offline maintenance after a dead update executor so the Gateway can start again without manual database repair. (#181695) Authored by @steipete. Thanks @RomneyDa and @PonySlayer28.</li>
-<li>Update compatibility: avoid premature state migrations, keep unrelated or older installed services from blocking valid configuration and Doctor operations, and retain plugin lifecycle ownership during lengthy finalization. (#186971, #187870, #187886, #187966, #190194, #196474, #188404) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @tomdailey55, @shakkernerd, and @Satoshi-Kusumoto.</li>
-<li>Installation diagnostics: fail clearly when Homebrew bootstrap fails, handle shell characters in private CLI install paths, start Windows setup after npm-shim installation, and use a private workspace when the system temporary directory is unsafe. (#187688, #189541, #185309, #187737) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @McgAtom, @obviyus, @DonnieFi, and @Yachiyo1680.</li>
-<li>Large histories: bound transcript trimming, indexing, memory export, and Doctor repair to avoid exhausting worker or Gateway memory. (#194066, #196158, #195459, #196480) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @ericcaiwx-star, @obviyus, and @garrytan.</li>
-<li>Startup responsiveness: narrow session recovery reads and avoid delaying plugin startup on large session stores. (#176737, #181289) Authored by @steipete. Thanks @oxen-horse.</li>
-<li>Persistent state: preserve PostgreSQL commit durability, settle staged authority at physical commit, and recover chats after database connection loss. (#180821, #193842, #181661) Authored by @steipete. Thanks @joshavant, @RomneyDa, and @vincentkoc.</li>
-<li>Files: reject stale saves after the workspace has been replaced instead of writing into the wrong workspace state. (#178336) Authored by @steipete. Thanks @RomneyDa and @shakkernerd.</li>
-<li>Shared-session privacy: keep another viewer&#39;s Side chat and private model prompt projections out of displayed content. (#185390, #173460) Authored by @steipete. Thanks @Patrick-Erichsen and @obviyus.</li>
-<li>Secrets: redact credentials in quoted compaction output and keep Skills-page key saves from replacing SecretRefs with plaintext. (#197349, #197319) Authored by @steipete. Thanks @obviyus and @mmaps.</li>
-<li>Configuration safety: reject reserved assignment keys, preserve restrictive allowlists after filtering, keep disabled mixed-case plugins disabled, and avoid catalog imports beside stored SecretRefs. (#191389, #190068, #188846, #179802) Authored by @steipete. Thanks @RomneyDa, @obviyus, @vincentkoc, @wangmiao0668000666, @yetval, @masatohoshino, and @ensignwesley.</li>
-<li>Tool authority: require effective approval for delegated changes, check prepared images through input-policy hooks, and reject late or ambiguous capability-scoped attachment requests. (#196984, #196337, #159106, #190863) Authored by @steipete. Thanks @joshavant, @montrellcruse, @RomneyDa, @vincentkoc, @sallyom, and @arpe1618.</li>
-<li>Sandbox upgrades: protect writable ancestors of nested skill mounts, prepare protected mount sources at first launch, and resume turns after mount additions. (#180840, #182412, #182789) Authored by @steipete. Thanks @RomneyDa, @eleqtrizit, @momothemage, and @akang1798.</li>
-<li>Repository and ingestion boundaries: restrict limited roles to public repositories and reject special files during memory-wiki ingestion. (#194830, #187621) Thanks @vyctorbrzezowski, @Leon-SK668, and @obviyus.</li>
-<li>Restart delivery: preserve original prompts, recover Telegram final replies, and keep WhatsApp responses and Signal inbound messages across reloads or reconnects. (#187157, #195400, #168778, #187667) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @shakkernerd, @jason-allen-oneal, @mcaxtr, @HermanZeng, and @obviyus.</li>
-<li>Telegram and IRC: deliver agent inline-button taps before expiry and honor explicitly empty IRC channel sender lists. (#196217, #196293) Authored by @steipete. Thanks @goslingmanagment, @dmsrg399, @obviyus, @kkernan, and @mmaps.</li>
-<li>Streaming responsiveness: prevent long non-streaming Slack reasoning and deeply nested progress-label paths from freezing the Gateway. (#196250, #196282) Authored by @steipete. Thanks @RomneyDa, @ptu-gh, @obviyus, and @LeizhenZhang.</li>
-<li>Automation completion: retain session-targeted cron and system-event replies, prepare completion permissions before loading requester state, and release suspended helper completions correctly. (#196750, #197434, #197323) Authored by @steipete. Thanks @vincentkoc, @jlapenna, @RomneyDa, @1052326311, @masatohoshino, @obviyus, @holgergruenhagen, and @wr-web.</li>
-<li>Code Mode execution: settle failed calls, bound silent streams, retain process results at suspended-run capacity, and stop cleanly after reply-decoding memory exhaustion. (#196435, #196927, #188023) Authored by @steipete. Thanks @RomneyDa and @vincentkoc.</li>
-<li>Claude sessions: avoid startup deadlocks and first-turn failures following cancelled login checks during token refresh. (#173011, #197032) Authored by @steipete. Thanks @RomneyDa, @ericcaiwx-star, @sopa-gpters, @obviyus, and @kir1ll.</li>
-<li>Provider recovery: retain quota recovery across concurrent sessions, accept retained Z.AI Coding Plan models, remove invalid Gemini schema enums, and bound silent native-session startup. (#176602, #195390, #196742, #196517) Authored by @steipete. Thanks @montrellcruse, @RomneyDa, @vincentkoc, @jason-allen-oneal, @obviyus, and @yixiaoer-520.</li>
-<li>Conversation continuity: keep active turns running across automatic rollover, preserve canonical reconstructed context, and release memory after non-announcing helpers finish. (#197345, #194362, #196672) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @gloss-dandelion-cult, @sunlit-deng, @maxdjohnson, @vincentkoc, @Jo2234, @abacha, @rabsef-bicrym, and @jalehman.</li>
-<li>Plugin lifecycle: avoid holding the state writer during initial admission, prevent configuration-only restarts from hanging reloads, and keep official plugin selectors on the stable channel. (#182117, #182331, #194812) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, and @DonnieFi.</li>
-<li>Cloud preparation: bootstrap private QA builds correctly and avoid falsely reporting unsaved work during fresh guest PR preparation. (#181824, #185777) Authored by @steipete. Thanks @RomneyDa and @shakkernerd.</li>
-<li>Doctor and recovery: support startup with conflicting legacy exec approvals, avoid read-only database copies on full disks, reject incomplete database-port success, and skip missing sanitized config companions when nothing remains to import. (#196401, #196346, #194595, #186998) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @fuller-stack-dev, @ylcn91, @reisball, and @AlyaKoni.</li>
-<li>Workspace readiness: do not mistake sandbox-written files for Gateway readiness, and preserve command outcomes when shutdown fails. (#197248, #188891) Authored by @steipete. Thanks @RomneyDa, @masatohoshino, @obviyus, and @mmaps.</li>
-<li>Session navigation: keep touch links clear of row actions and prevent Doctor repairs from renaming the main session to an internal heartbeat marker. (#194840, #179219) Authored by @steipete. Thanks @VACInc, @Satoshi-Kusumoto, @RomneyDa, @najef1979-code, and @vyctorbrzezowski.</li>
-<li>Rescue commands: retain useful diagnostic findings when a command exits nonzero instead of losing the response. (#195451) Authored by @steipete. Thanks @wr-web and @mdarapour.</li>
-</ul>
-<h3>Complete contribution record</h3>
-<p>The full contribution record is available in the tag-pinned <a href="https://github.com/openclaw/openclaw/blob/v2026.10.33/CHANGELOG/records/2026.10.33.md#complete-contribution-record">CHANGELOG.md</a>.</p>
-<h3>Release verification</h3>
-<ul>
-<li>npm package: <a href="https://www.npmjs.com/package/openclaw/v/2026.10.33">https://www.npmjs.com/package/openclaw/v/2026.10.33</a></li>
-<li>registry tarball: <a href="https://registry.npmjs.org/openclaw/-/openclaw-2026.10.33.tgz">https://registry.npmjs.org/openclaw/-/openclaw-2026.10.33.tgz</a></li>
-<li>integrity: <code>sha512-OMJvs7fSwBPBENfeghTDKo2uxQ2r6zkIH1KcYevSEY6Ca3DTEunbfuPlSE+lmvOZFmyLLefeQgcoVExqEV7IeQ==</code></li>
-<li>release SHA: <code>5196fbbf89838939b0c2e29c09b8829afbc0d415</code></li>
-<li>full release CI report: <a href="https://github.com/openclaw/releases/blob/main/evidence/2026.10.33/release-evidence.md">https://github.com/openclaw/releases/blob/main/evidence/2026.10.33/release-evidence.md</a></li>
-<li>release publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44230483761">https://github.com/openclaw/openclaw/actions/runs/44230483761</a></li>
-<li>npm preflight: <a href="https://github.com/openclaw/openclaw/actions/runs/44172949544">https://github.com/openclaw/openclaw/actions/runs/44172949544</a></li>
-<li>full release validation: <a href="https://github.com/openclaw/openclaw/actions/runs/44172195898">https://github.com/openclaw/openclaw/actions/runs/44172195898</a></li>
-<li>plugin npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44231830783">https://github.com/openclaw/openclaw/actions/runs/44231830783</a></li>
-<li>ClawHub: not published for extended-stable releases.</li>
-<li>OpenClaw npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44222774608/attempts/1">https://github.com/openclaw/openclaw/actions/runs/44222774608/attempts/1</a></li>
-<li>npm Telegram beta E2E: not supplied</li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<p>This is a gateway-only <code>extended-stable</code> release, which is our current equivalent to LTS. This release is OpenClaw from the end of October 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is <a href="https://github.com/openclaw/openclaw/releases#release-v2026.11.5">2026.11.5</a></p>
-<h2>2026.10.33</h2>
-<p>This extended-stable release brings cumulative Gateway and core-plugin improvements since 2026.9.37, plus the selected maintenance fixes on the approved 2026.11.4 product baseline. Distribution covers the core npm package, matching official npm plugins, and Gateway Docker images; native-app releases are not included.</p>
-<h3>Highlights</h3>
-<ul>
-<li>Long conversations and large session stores use bounded export and recovery work, reducing out-of-memory failures during chat, memory export, Doctor repair, and Gateway startup. (#194066, #196158, #195459, #196480, #176737, #181289) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @ericcaiwx-star, @obviyus, @garrytan, and @oxen-horse.</li>
-<li>Interrupted updates recover when their executor dies instead of leaving the Gateway stuck offline, while version-skew checks protect state still used by an installed service. (#181695, #186971, #187819) Authored by @steipete. Thanks @RomneyDa, @PonySlayer28, @tomdailey55, @jalehman, @fuller-stack-dev, and @vincentkoc.</li>
-<li>Replies survive more restart and reconnect paths, preserving original prompts, recovering Telegram responses, and avoiding lost WhatsApp replies or skipped Signal messages. (#187157, #195400, #168778, #187667) Thanks @shakkernerd, @jason-allen-oneal, @mcaxtr, @HermanZeng, and @obviyus.</li>
-<li>Shared-session privacy is stronger: Side chat stays private to its viewer, internal model prompts stay out of displayed output, and compaction redacts credentials in quoted summaries. (#185390, #173460, #197349) Authored by @steipete. Thanks @Satoshi-Kusumoto, @RomneyDa, @zhangguiping-xydt, @Patrick-Erichsen, and @obviyus.</li>
-<li>Automations can react to polled conditions and MCP events, run repeatable scripts, and use explicitly allowed MCP servers. (#101195, #165399, #160996, #160995) Authored by @steipete. Thanks @obviyus.</li>
-<li>Installed skills can be searched and read on demand, helping agents find relevant instructions without putting every installed skill into the prompt. (#158089, #158090, #158091, #160538) Authored by @steipete. Thanks @RomneyDa and @vincentkoc.</li>
-<li>Sessions can import existing Claude Code or Codex transcripts and move between local and cloud environments, with repository recipes and clearer cloud-startup progress. (#161955, #171690, #170862, #170895) Authored by @steipete. Thanks @joshavant and @RomneyDa.</li>
-</ul>
-<h3>Additional maintenance fixes</h3>
-<ul>
-<li>Provider continuity: preserve server compaction checkpoints across credential or model changes on the same provider API and endpoint, avoiding unnecessary history replay. (#200063, #200208) Thanks @obviyus.</li>
-<li>macOS installation: preserve the controlling terminal during shell installation so onboarding can install plugins without detached Node subprocesses aborting. (#200247) Thanks @miguelbranco80.</li>
-<li>Update recovery: record successful Gateway startup writes for the next Doctor run without accepting changes that predate startup. (#200260) Thanks @RomneyDa.</li>
-<li>Existing device folders: recognize models using the implicit OpenClaw runtime without turning that default into an explicit session override. (#190065) Thanks @obviyus.</li>
-<li>Plugin compatibility: retain the signed 2026.11.4 source baseline as this release&#39;s compatibility identity without changing its displayed version or lowering plugin API requirements. (#200302) Thanks @RomneyDa.</li>
-</ul>
-<h3>Changes</h3>
-<ul>
-<li>Session organization: snooze conversations, choose a custom wake time, and explicitly organize or archive nested conversations. (#161960, #171255, #168076) Authored by @steipete. Thanks @jacobtomlinson.</li>
-<li>Session context: show task progress in Details, indicate when a chat is waiting on helpers, and open the Subagents panel from the chat&#39;s helper count. (#161674, #164190, #166142) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @vyctorbrzezowski, and @shakkernerd.</li>
-<li>Shared conversations: add emoji reactions to prompts and replies and configure when sessions may send or receive messages. (#161053, #162316) Authored by @steipete.</li>
-<li>Workspace placement: start sessions in existing folders on paired devices or select hosted workspaces when creating sessions. (#169722, #168259) Authored by @steipete. Thanks @obviyus.</li>
-<li>First-run setup: automatically choose inference and offer optional memory-embedding setup, including non-interactive embedding-only local setup. (#169628, #163693, #170153) Authored by @steipete. Thanks @PollyBot13 and @dh-js.</li>
-<li>Memory providers: use a provider-neutral memory runtime with host-resolved audiences and provider-owned pre-compaction flushes. (#162175, #162176, #162177) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, and @jalehman.</li>
-<li>Context management: use provider-native compaction on supported OpenAI and Anthropic API-key routes, server-side compaction for ChatGPT sign-in sessions, and model fallback after context-overflow recovery. (#168164, #168401, #170141) Authored by @steipete. Thanks @joshavant, @RomneyDa, @ceckert, @obviyus, @goslingmanagment, @dmsrg399, @aniketkrs, and @amirarenco-create.</li>
-<li>Model setup: support endpoint-resolved custom aliases, show provider recommendations first, and display active authentication subscription blocks. (#170009, #167370, #133087) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @xyrolle, @Leon-SK668, and @vincentkoc.</li>
-<li>Provider integrations: add Particle and Muse Code runtime support, including Muse sign-in through Model Setup. (#187135, #170487, #171526) Authored by @steipete. Thanks @RomneyDa and @obviyus.</li>
-<li>Voice calls: add per-call briefs, reports, live steering, callbacks, and voicemail detection; OpenAI realtime voice can use a custom endpoint. (#165716, #165632) Authored by @steipete. Thanks @jacobtomlinson and @mbelinky.</li>
-<li>Microsoft Teams: support multiple bot accounts. (#112811) Authored by @steipete. Thanks @jimmypuckett.</li>
-<li>X integration: add mentions, GitHub-verified repository writers, guest repository questions, and daily/monthly API cost limits. (#165138, #168071, #165354, #165351) Authored by @steipete.</li>
-<li>MCP apps: use apps across conversations and workspace files, keep an app&#39;s tool access while its view is open, and connect through a principal-bound relay. (#161747, #164496, #168233) Authored by @steipete.</li>
-<li>Plugin interfaces: let plugins dock conversations, open session panels, and supply Solid-based Control UI views. (#161957, #163428, #168408) Authored by @steipete. Thanks @jalehman.</li>
-<li>Plugin-assisted conversations: fork live context for background side questions and steer an active session through supported plugin operations. (#170146, #170152) Authored by @steipete. Thanks @RomneyDa, @ceckert, and @obviyus.</li>
-<li>Code Mode: retain store/load values across cells, replies, and restarts, and return wrapped browser observations for programmatic use. (#164086, #164833) Authored by @steipete. Thanks @RomneyDa, @alkor2000, and @potterdigital.</li>
-<li>Backups: support external-disk and Cloudflare R2 destinations and preserve PostgreSQL-backed stores through backups and updates. (#161913, #170828) Authored by @steipete. Thanks @joshavant and @RomneyDa.</li>
-<li>Database administration: add verified offline database-port operations with interrupted-port protection and replacement verification. (#170518, #171265, #171368) Authored by @steipete.</li>
-<li>Cloud environments: group environments by repository, save suggested profiles on first use, and provision verified Node toolchains. (#170892, #170875, #170796) Authored by @steipete.</li>
-<li>Control UI: customize branding and session backgrounds, play YouTube videos inline, fold code in diffs, and use terminal fonts with Nerd Font icons. (#168027, #168301, #164576, #172350, #166180) Authored by @steipete. Thanks @vyctorbrzezowski and @jacobtomlinson.</li>
-<li>Navigation and language: use a compact personal sidebar rail, return to Discord or Slack from session headers, and use Swedish localization. (#168325, #158742, #62063) Authored by @steipete. Thanks @VACInc, @Patrick-Erichsen, @yeager, and @vincentkoc.</li>
-<li>Installation: offer an opt-in pinned Bun runtime and standalone executables. (#168832, #172384) Authored by @steipete.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Update recovery: reclaim offline maintenance after a dead update executor so the Gateway can start again without manual database repair. (#181695) Authored by @steipete. Thanks @RomneyDa and @PonySlayer28.</li>
-<li>Update compatibility: avoid premature state migrations, keep unrelated or older installed services from blocking valid configuration and Doctor operations, and retain plugin lifecycle ownership during lengthy finalization. (#186971, #187870, #187886, #187966, #190194, #196474, #188404) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @tomdailey55, @shakkernerd, and @Satoshi-Kusumoto.</li>
-<li>Installation diagnostics: fail clearly when Homebrew bootstrap fails, handle shell characters in private CLI install paths, start Windows setup after npm-shim installation, and use a private workspace when the system temporary directory is unsafe. (#187688, #189541, #185309, #187737) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @McgAtom, @obviyus, @DonnieFi, and @Yachiyo1680.</li>
-<li>Large histories: bound transcript trimming, indexing, memory export, and Doctor repair to avoid exhausting worker or Gateway memory. (#194066, #196158, #195459, #196480) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @ericcaiwx-star, @obviyus, and @garrytan.</li>
-<li>Startup responsiveness: narrow session recovery reads and avoid delaying plugin startup on large session stores. (#176737, #181289) Authored by @steipete. Thanks @oxen-horse.</li>
-<li>Persistent state: preserve PostgreSQL commit durability, settle staged authority at physical commit, and recover chats after database connection loss. (#180821, #193842, #181661) Authored by @steipete. Thanks @joshavant, @RomneyDa, and @vincentkoc.</li>
-<li>Files: reject stale saves after the workspace has been replaced instead of writing into the wrong workspace state. (#178336) Authored by @steipete. Thanks @RomneyDa and @shakkernerd.</li>
-<li>Shared-session privacy: keep another viewer&#39;s Side chat and private model prompt projections out of displayed content. (#185390, #173460) Authored by @steipete. Thanks @Patrick-Erichsen and @obviyus.</li>
-<li>Secrets: redact credentials in quoted compaction output and keep Skills-page key saves from replacing SecretRefs with plaintext. (#197349, #197319) Authored by @steipete. Thanks @obviyus and @mmaps.</li>
-<li>Configuration safety: reject reserved assignment keys, preserve restrictive allowlists after filtering, keep disabled mixed-case plugins disabled, and avoid catalog imports beside stored SecretRefs. (#191389, #190068, #188846, #179802) Authored by @steipete. Thanks @RomneyDa, @obviyus, @vincentkoc, @wangmiao0668000666, @yetval, @masatohoshino, and @ensignwesley.</li>
-<li>Tool authority: require effective approval for delegated changes, check prepared images through input-policy hooks, and reject late or ambiguous capability-scoped attachment requests. (#196984, #196337, #159106, #190863) Authored by @steipete. Thanks @joshavant, @montrellcruse, @RomneyDa, @vincentkoc, @sallyom, and @arpe1618.</li>
-<li>Sandbox upgrades: protect writable ancestors of nested skill mounts, prepare protected mount sources at first launch, and resume turns after mount additions. (#180840, #182412, #182789) Authored by @steipete. Thanks @RomneyDa, @eleqtrizit, @momothemage, and @akang1798.</li>
-<li>Repository and ingestion boundaries: restrict limited roles to public repositories and reject special files during memory-wiki ingestion. (#194830, #187621) Thanks @vyctorbrzezowski, @Leon-SK668, and @obviyus.</li>
-<li>Restart delivery: preserve original prompts, recover Telegram final replies, and keep WhatsApp responses and Signal inbound messages across reloads or reconnects. (#187157, #195400, #168778, #187667) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @shakkernerd, @jason-allen-oneal, @mcaxtr, @HermanZeng, and @obviyus.</li>
-<li>Telegram and IRC: deliver agent inline-button taps before expiry and honor explicitly empty IRC channel sender lists. (#196217, #196293) Authored by @steipete. Thanks @goslingmanagment, @dmsrg399, @obviyus, @kkernan, and @mmaps.</li>
-<li>Streaming responsiveness: prevent long non-streaming Slack reasoning and deeply nested progress-label paths from freezing the Gateway. (#196250, #196282) Authored by @steipete. Thanks @RomneyDa, @ptu-gh, @obviyus, and @LeizhenZhang.</li>
-<li>Automation completion: retain session-targeted cron and system-event replies, prepare completion permissions before loading requester state, and release suspended helper completions correctly. (#196750, #197434, #197323) Authored by @steipete. Thanks @vincentkoc, @jlapenna, @RomneyDa, @1052326311, @masatohoshino, @obviyus, @holgergruenhagen, and @wr-web.</li>
-<li>Code Mode execution: settle failed calls, bound silent streams, retain process results at suspended-run capacity, and stop cleanly after reply-decoding memory exhaustion. (#196435, #196927, #188023) Authored by @steipete. Thanks @RomneyDa and @vincentkoc.</li>
-<li>Claude sessions: avoid startup deadlocks and first-turn failures following cancelled login checks during token refresh. (#173011, #197032) Authored by @steipete. Thanks @RomneyDa, @ericcaiwx-star, @sopa-gpters, @obviyus, and @kir1ll.</li>
-<li>Provider recovery: retain quota recovery across concurrent sessions, accept retained Z.AI Coding Plan models, remove invalid Gemini schema enums, and bound silent native-session startup. (#176602, #195390, #196742, #196517) Authored by @steipete. Thanks @montrellcruse, @RomneyDa, @vincentkoc, @jason-allen-oneal, @obviyus, and @yixiaoer-520.</li>
-<li>Conversation continuity: keep active turns running across automatic rollover, preserve canonical reconstructed context, and release memory after non-announcing helpers finish. (#197345, #194362, #196672) Authored by @steipete. Thanks @RomneyDa, @ceckert, @obviyus, @gloss-dandelion-cult, @sunlit-deng, @maxdjohnson, @vincentkoc, @Jo2234, @abacha, @rabsef-bicrym, and @jalehman.</li>
-<li>Plugin lifecycle: avoid holding the state writer during initial admission, prevent configuration-only restarts from hanging reloads, and keep official plugin selectors on the stable channel. (#182117, #182331, #194812) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, and @DonnieFi.</li>
-<li>Cloud preparation: bootstrap private QA builds correctly and avoid falsely reporting unsaved work during fresh guest PR preparation. (#181824, #185777) Authored by @steipete. Thanks @RomneyDa and @shakkernerd.</li>
-<li>Doctor and recovery: support startup with conflicting legacy exec approvals, avoid read-only database copies on full disks, reject incomplete database-port success, and skip missing sanitized config companions when nothing remains to import. (#196401, #196346, #194595, #186998) Authored by @steipete. Thanks @RomneyDa, @vincentkoc, @fuller-stack-dev, @ylcn91, @reisball, and @AlyaKoni.</li>
-<li>Workspace readiness: do not mistake sandbox-written files for Gateway readiness, and preserve command outcomes when shutdown fails. (#197248, #188891) Authored by @steipete. Thanks @RomneyDa, @masatohoshino, @obviyus, and @mmaps.</li>
-<li>Session navigation: keep touch links clear of row actions and prevent Doctor repairs from renaming the main session to an internal heartbeat marker. (#194840, #179219) Authored by @steipete. Thanks @VACInc, @Satoshi-Kusumoto, @RomneyDa, @najef1979-code, and @vyctorbrzezowski.</li>
-<li>Rescue commands: retain useful diagnostic findings when a command exits nonzero instead of losing the response. (#195451) Authored by @steipete. Thanks @wr-web and @mdarapour.</li>
-</ul>
-<h3>Complete contribution record</h3>
-<p>The full contribution record is available in the tag-pinned <a href="https://github.com/openclaw/openclaw/blob/v2026.10.33/CHANGELOG/records/2026.10.33.md#complete-contribution-record">CHANGELOG.md</a>.</p>
-<h3>Release verification</h3>
-<ul>
-<li>npm package: <a href="https://www.npmjs.com/package/openclaw/v/2026.10.33">https://www.npmjs.com/package/openclaw/v/2026.10.33</a></li>
-<li>registry tarball: <a href="https://registry.npmjs.org/openclaw/-/openclaw-2026.10.33.tgz">https://registry.npmjs.org/openclaw/-/openclaw-2026.10.33.tgz</a></li>
-<li>integrity: <code>sha512-OMJvs7fSwBPBENfeghTDKo2uxQ2r6zkIH1KcYevSEY6Ca3DTEunbfuPlSE+lmvOZFmyLLefeQgcoVExqEV7IeQ==</code></li>
-<li>release SHA: <code>5196fbbf89838939b0c2e29c09b8829afbc0d415</code></li>
-<li>full release CI report: <a href="https://github.com/openclaw/releases/blob/main/evidence/2026.10.33/release-evidence.md">https://github.com/openclaw/releases/blob/main/evidence/2026.10.33/release-evidence.md</a></li>
-<li>release publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44230483761">https://github.com/openclaw/openclaw/actions/runs/44230483761</a></li>
-<li>npm preflight: <a href="https://github.com/openclaw/openclaw/actions/runs/44172949544">https://github.com/openclaw/openclaw/actions/runs/44172949544</a></li>
-<li>full release validation: <a href="https://github.com/openclaw/openclaw/actions/runs/44172195898">https://github.com/openclaw/openclaw/actions/runs/44172195898</a></li>
-<li>plugin npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44231830783">https://github.com/openclaw/openclaw/actions/runs/44231830783</a></li>
-<li>ClawHub: not published for extended-stable releases.</li>
-<li>OpenClaw npm publish: <a href="https://github.com/openclaw/openclaw/actions/runs/44222774608/attempts/1">https://github.com/openclaw/openclaw/actions/runs/44222774608/attempts/1</a></li>
 <li>npm Telegram beta E2E: not supplied</li>
 </ul>
 ]]></content:encoded>

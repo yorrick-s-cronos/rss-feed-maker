@@ -4,11 +4,23 @@
         <title>El Fintualist</title>
         <link>https://fintualist.com/chile/</link>
         <description>En Fintualist te contamos cada semana noticias interesantes e historias sobre economía, política, inversiones, ciencia, tecnología y finanzas.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 17:15:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 15:11:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>es</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/fintualist.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[El artista de la semana | Haddon Sundblom]]></title>
+            <link>https://fintualist.com/chile/cultura/el-artista-de-la-semana-haddon-sundblom/</link>
+            <guid>https://fintualist.com/chile/cultura/el-artista-de-la-semana-haddon-sundblom/</guid>
+            <pubDate>Mon, 21 Dec 2026 15:11:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[📍 Mercados en vivo - Sorpresa del Banco Central]]></title>
+            <link>https://fintualist.com/chile/economia/mercados/actualizacion-mercado-cl/</link>
+            <guid>https://fintualist.com/chile/economia/mercados/actualizacion-mercado-cl/</guid>
+            <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[El hype de Skydive y más noticias | Fintualist 306 🗞️]]></title>
             <link>https://fintualist.com/chile/newsletters/el-hype-de-skydive-intualist-306/</link>
@@ -22,16 +34,10 @@
             <pubDate>Tue, 15 Dec 2026 12:12:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cómo aprovechar beneficios sin ser experto tributario]]></title>
-            <link>https://fintualist.com/chile/educacion-financiera/como-aprovechar-beneficios-sin-ser-experto-tributario/</link>
-            <guid>https://fintualist.com/chile/educacion-financiera/como-aprovechar-beneficios-sin-ser-experto-tributario/</guid>
-            <pubDate>Mon, 14 Dec 2026 21:44:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[¿La inversión en IA está generando retornos para los 3 Hyperscalers?]]></title>
-            <link>https://fintualist.com/chile/educacion-financiera/la-inversion-en-ia-esta-generando-retornos-para-los-3-hyperscalers/</link>
-            <guid>https://fintualist.com/chile/educacion-financiera/la-inversion-en-ia-esta-generando-retornos-para-los-3-hyperscalers/</guid>
-            <pubDate>Mon, 14 Dec 2026 19:58:01 GMT</pubDate>
+            <title><![CDATA[La Fed anticipa más alzas - Mercados al 11 de diciembre]]></title>
+            <link>https://fintualist.com/chile/economia/mercados/la-fed-anticipa-mas-alzas-mercados-al-11-de-diciembre-2/</link>
+            <guid>https://fintualist.com/chile/economia/mercados/la-fed-anticipa-mas-alzas-mercados-al-11-de-diciembre-2/</guid>
+            <pubDate>Fri, 11 Dec 2026 16:11:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[La Fed anticipa más alzas - Mercados al 11 de diciembre]]></title>
@@ -122,12 +128,6 @@
             <link>https://fintualist.com/chile/educacion-financiera/a-quien-culpamos-ahora-el-dolar-a-luca-edicion-2026/</link>
             <guid>https://fintualist.com/chile/educacion-financiera/a-quien-culpamos-ahora-el-dolar-a-luca-edicion-2026/</guid>
             <pubDate>Tue, 17 Nov 2026 18:23:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[¿Deducir $152,000 extras de impuestos cada año? Conoce la Cuenta Especial para el Ahorro (CEA)]]></title>
-            <link>https://fintualist.com/mexico/educacion-financiera/deducir-152-000-mas-de-impuestos-cada-ano-conoce-la-cuenta-especial-para-el-ahorro-cea/</link>
-            <guid>https://fintualist.com/mexico/educacion-financiera/deducir-152-000-mas-de-impuestos-cada-ano-conoce-la-cuenta-especial-para-el-ahorro-cea/</guid>
-            <pubDate>Thu, 12 Nov 2026 14:59:40 GMT</pubDate>
         </item>
     </channel>
 </rss>
