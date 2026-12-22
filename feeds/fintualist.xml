@@ -4,11 +4,17 @@
         <title>El Fintualist</title>
         <link>https://fintualist.com/chile/</link>
         <description>En Fintualist te contamos cada semana noticias interesantes e historias sobre economía, política, inversiones, ciencia, tecnología y finanzas.</description>
-        <lastBuildDate>Mon, 21 Dec 2026 15:11:08 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 15:55:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>es</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/fintualist.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[¿Cuánto vale la emoción en finanzas? Un 73% más de ahorro]]></title>
+            <link>https://fintualist.com/chile/educacion-financiera/cuanto-vale-la-emocion-en-finanzas-un-73-mas-de-ahorro/</link>
+            <guid>https://fintualist.com/chile/educacion-financiera/cuanto-vale-la-emocion-en-finanzas-un-73-mas-de-ahorro/</guid>
+            <pubDate>Mon, 21 Dec 2026 15:55:16 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[El artista de la semana | Haddon Sundblom]]></title>
             <link>https://fintualist.com/chile/cultura/el-artista-de-la-semana-haddon-sundblom/</link>
@@ -26,12 +32,6 @@
             <link>https://fintualist.com/chile/newsletters/el-hype-de-skydive-intualist-306/</link>
             <guid>https://fintualist.com/chile/newsletters/el-hype-de-skydive-intualist-306/</guid>
             <pubDate>Thu, 17 Dec 2026 17:15:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Las mejores películas navideñas… que no tienen nada que ver con la Navidad.]]></title>
-            <link>https://fintualist.com/chile/cultura/cine-series/las-mejores-peliculas-navidenas-que-no-tienen-nada-que-ver-con-la-navidad/</link>
-            <guid>https://fintualist.com/chile/cultura/cine-series/las-mejores-peliculas-navidenas-que-no-tienen-nada-que-ver-con-la-navidad/</guid>
-            <pubDate>Tue, 15 Dec 2026 12:12:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[La Fed anticipa más alzas - Mercados al 11 de diciembre]]></title>

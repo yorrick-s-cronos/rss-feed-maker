@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-22T08:57:48.847Z",
+  "lastSuccess": "2026-12-22T16:49:45.302Z",
   "articleCount": 10,
   "knownLinks": [
+    "https://aleph-alpha.com/en/blog/baked-in-how-we-train-for-safety/",
     "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
     "https://aleph-alpha.com/en/blog/sparse-attention-in-bienenelfe-1-1/",
     "https://aleph-alpha.com/en/blog/bienenelfe-1-1/",
@@ -10,8 +11,7 @@
     "https://aleph-alpha.com/en/blog/translated-words-untranslated-meaning/",
     "https://aleph-alpha.com/en/blog/why-rl-environments-have-always-been-an-infra-problem/",
     "https://aleph-alpha.com/en/blog/mind-the-tokenizer/",
-    "https://aleph-alpha.com/en/blog/balancing-experts-at-two-scales/",
-    "https://aleph-alpha.com/en/blog/priorbpb/"
+    "https://aleph-alpha.com/en/blog/balancing-experts-at-two-scales/"
   ],
   "consecutiveErrors": 0
 }

@@ -10,9 +10,21 @@
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Claude Opus 5.6 and Claude Sonnet 5.6]]></title>
+            <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+            <guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Turn ideas into physical objects with Claude 3D Builds]]></title>
             <link>https://claude.com/resources/articles/claude-3d-builds</link>
             <guid>https://claude.com/resources/articles/claude-3d-builds</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Getting the most out of Opus 5.6]]></title>
+            <link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
+            <guid>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</guid>
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -70,21 +82,9 @@
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Advancing Claude for Microsoft 365]]></title>
-            <link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
-            <guid>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[How the Claude Code team uses Artifacts]]></title>
             <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
             <guid>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rethinking Claude Code best practices]]></title>
-            <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
-            <guid>https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
