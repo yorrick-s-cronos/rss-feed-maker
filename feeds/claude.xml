@@ -4,11 +4,17 @@
         <title>Claude Blog</title>
         <link>https://claude.com/blog</link>
         <description>Product news and best practices for teams building with Claude.</description>
-        <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/claude.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Turn ideas into physical objects with Claude 3D Builds]]></title>
+            <link>https://claude.com/resources/articles/claude-3d-builds</link>
+            <guid>https://claude.com/resources/articles/claude-3d-builds</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Seven security projects for defenders to start now]]></title>
             <link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
@@ -80,12 +86,6 @@
             <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
             <guid>https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Making Claude Science easier to use and share]]></title>
-            <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
-            <guid>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bringing Salesforce into Claude]]></title>

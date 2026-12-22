@@ -10,11 +10,25 @@
         <language>en</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/anthropic-news.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[Piloting a speed limit on AI self-improvement]]></title>
+            <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+            <guid>https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What we learned from holding a new frontier model back from capabilities research for 14 days.]]></description>
+        </item>
+        <item>
             <title><![CDATA[Updating Claude’s constitution]]></title>
             <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
             <guid>https://www.anthropic.com/news/updating-claudes-constitution</guid>
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Introducing Claude Opus 5.6 and Claude Sonnet 5.6]]></title>
+            <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+            <guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.]]></description>
         </item>
         <item>
             <title><![CDATA[Expanding our safeguards on AI research]]></title>
@@ -161,20 +175,6 @@
             <guid>https://www.anthropic.com/news/2026-us-midterms</guid>
             <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Anthropic opens Singapore office and signs MOU with the Government of Singapore]]></title>
-            <link>https://www.anthropic.com/news/singapore-office-opening</link>
-            <guid>https://www.anthropic.com/news/singapore-office-opening</guid>
-            <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Strengthening our defenses against distillation attacks]]></title>
-            <link>https://www.anthropic.com/news/distillation-defenses</link>
-            <guid>https://www.anthropic.com/news/distillation-defenses</guid>
-            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.]]></description>
         </item>
     </channel>
 </rss>

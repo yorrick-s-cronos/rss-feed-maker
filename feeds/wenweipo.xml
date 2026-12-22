@@ -4,11 +4,23 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Mon, 21 Dec 2026 15:55:05 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 22:51:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[深圳灣口岸再添巴士專線　行程時長縮短一半]]></title>
+            <link>https://www.wenweipo.com/a/202612/22/AP6b29ad66e4b028ec0198fa72.html</link>
+            <guid>https://www.wenweipo.com/a/202612/22/AP6b29ad66e4b028ec0198fa72.html</guid>
+            <pubDate>Mon, 21 Dec 2026 22:51:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[時尚穿搭閃耀聖誕佳節  珠寶香氛送上暖心祝福]]></title>
+            <link>https://www.wenweipo.com/a/202612/22/AP6b298a10e4b028ec0198f835.html</link>
+            <guid>https://www.wenweipo.com/a/202612/22/AP6b298a10e4b028ec0198f835.html</guid>
+            <pubDate>Mon, 21 Dec 2026 20:20:30 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[（有片）伴着夕陽起飛！直擊空軍殲-16跨晝夜飛行]]></title>
             <link>https://www.wenweipo.com/a/202612/21/AP6b294bdae4b028ec0198f5e9.html</link>
@@ -22,22 +34,10 @@
             <pubDate>Mon, 21 Dec 2026 12:52:38 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[熱話「港」唔停｜Omart會員大讚港產竹昇麵超值  加冬菜什丸更正 !]]></title>
-            <link>https://www.wenweipo.com/a/202612/21/AP6b2911fbe4b028ec0198f12a.html</link>
-            <guid>https://www.wenweipo.com/a/202612/21/AP6b2911fbe4b028ec0198f12a.html</guid>
-            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[專家：遼寧艦兩個多月海上部署創紀錄　航母編隊體系作戰能力顯著增強]]></title>
             <link>https://www.wenweipo.com/a/202612/21/AP6b29148de4b028ec0198f14a.html</link>
             <guid>https://www.wenweipo.com/a/202612/21/AP6b29148de4b028ec0198f14a.html</guid>
             <pubDate>Mon, 21 Dec 2026 11:59:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[寒冷天氣警告現正生效 民政事務總署續開18間臨時避寒中心]]></title>
-            <link>https://www.wenweipo.com/a/202612/21/AP6b2911e9e4b028ec0198f128.html</link>
-            <guid>https://www.wenweipo.com/a/202612/21/AP6b2911e9e4b028ec0198f128.html</guid>
-            <pubDate>Mon, 21 Dec 2026 11:47:52 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[海關兩日破4宗航空旅客販毒案 檢700多萬毒品拘5男女]]></title>
@@ -62,12 +62,6 @@
             <link>https://www.wenweipo.com/a/202612/21/AP6b28ddf9e4b028ec0198ebc7.html</link>
             <guid>https://www.wenweipo.com/a/202612/21/AP6b28ddf9e4b028ec0198ebc7.html</guid>
             <pubDate>Mon, 21 Dec 2026 08:06:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[港人北上增添好去處　首批50條廣東森林步道亮相]]></title>
-            <link>https://www.wenweipo.com/a/202612/21/AP6b28dc18e4b028ec0198eb9d.html</link>
-            <guid>https://www.wenweipo.com/a/202612/21/AP6b28dc18e4b028ec0198eb9d.html</guid>
-            <pubDate>Mon, 21 Dec 2026 07:58:14 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）今期「港」乜嘢 | 初級大人過聖誕！和牛樹下輕慶祝 幸福感照樣爆燈]]></title>
