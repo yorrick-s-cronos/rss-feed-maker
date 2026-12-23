@@ -4,11 +4,23 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Wed, 23 Dec 2026 08:34:16 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 13:51:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[MFG榮膺PropertyGuru年度綠色商業項目金獎]]></title>
+            <link>https://www.wenweipo.com/a/202612/23/AP6b2bd1d4e4b005bed4cb0b0a.html</link>
+            <guid>https://www.wenweipo.com/a/202612/23/AP6b2bd1d4e4b005bed4cb0b0a.html</guid>
+            <pubDate>Wed, 23 Dec 2026 13:51:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[平安夜特別交通安排│西九龍和中區部分道路分階段封閉]]></title>
+            <link>https://www.wenweipo.com/a/202612/23/AP6b2b9f93e4b005bed4cb05f5.html</link>
+            <guid>https://www.wenweipo.com/a/202612/23/AP6b2b9f93e4b005bed4cb05f5.html</guid>
+            <pubDate>Wed, 23 Dec 2026 10:16:50 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[今期「港」乜嘢｜按指甲能逆轉老花白內障？中醫林蓓茵拆解迷思 教你真正養眼術！]]></title>
             <link>https://www.wenweipo.com/a/202612/23/AP6b2b878ae4b005bed4cb025d.html</link>
@@ -32,12 +44,6 @@
             <link>https://www.wenweipo.com/a/202612/23/AP6b2b5c0ce4b005bed4cafd55.html</link>
             <guid>https://www.wenweipo.com/a/202612/23/AP6b2b5c0ce4b005bed4cafd55.html</guid>
             <pubDate>Wed, 23 Dec 2026 05:28:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[聖誕香港18間家庭醫學診所開診　一文睇清假期就醫安排！]]></title>
-            <link>https://www.wenweipo.com/a/202612/23/AP6b2b42cce4b005bed4cafa4b.html</link>
-            <guid>https://www.wenweipo.com/a/202612/23/AP6b2b42cce4b005bed4cafa4b.html</guid>
-            <pubDate>Wed, 23 Dec 2026 03:40:59 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）遼寧艦編隊長周期海上部署　意味着什麼？]]></title>
@@ -68,12 +74,6 @@
             <link>https://www.wenweipo.com/a/202612/22/AP6b2a85ace4b005bed4caeab9.html</link>
             <guid>https://www.wenweipo.com/a/202612/22/AP6b2a85ace4b005bed4caeab9.html</guid>
             <pubDate>Tue, 22 Dec 2026 14:14:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[「粵車南下」進入香港市區一周年　灣區自駕「雙向直通」漸成常態]]></title>
-            <link>https://www.wenweipo.com/a/202612/22/AP6b2a804be4b005bed4caea37.html</link>
-            <guid>https://www.wenweipo.com/a/202612/22/AP6b2a804be4b005bed4caea37.html</guid>
-            <pubDate>Tue, 22 Dec 2026 13:51:06 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[今期「港」乜嘢 │ 聖誕48小時大灣區微度假！ 親子情侶爸媽路線  總有一條啱你]]></title>
