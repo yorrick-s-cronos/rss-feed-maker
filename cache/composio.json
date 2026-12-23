@@ -1,9 +1,10 @@
 {
-  "lastSuccess": "2026-12-23T02:25:08.582Z",
+  "lastSuccess": "2026-12-23T10:09:30.198Z",
   "articleCount": 20,
   "knownLinks": [
     "https://composio.dev/blog/introducing-composio-eu-region",
     "https://composio.dev/blog/a-practical-guide-to-evaluating-agent-traces",
+    "https://composio.dev/blog/agent-swarms-on-call",
     "https://composio.dev/blog/ops-solver",
     "https://composio.dev/blog/introducing-composio-byoc",
     "https://composio.dev/blog/replacing-our-postgres-queue-at-45-million-polls-a-day",
@@ -20,8 +21,7 @@
     "https://composio.dev/blog/your-agents-can-signup-for-composio",
     "https://composio.dev/blog/announcing-universal-cli-by-composio",
     "https://composio.dev/blog/the-self-improving-ai-system-that-built-itself",
-    "https://composio.dev/blog/introducing-tool-router-(beta)",
-    "https://composio.dev/blog/how-to-build-tools-for-ai-agents-a-field-guide"
+    "https://composio.dev/blog/introducing-tool-router-(beta)"
   ],
   "consecutiveErrors": 0
 }
