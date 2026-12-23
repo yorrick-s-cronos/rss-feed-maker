@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-23T17:21:56.025Z",
+  "lastSuccess": "2026-12-23T23:01:30.888Z",
   "articleCount": 20,
   "knownLinks": [
+    "https://blog.cloudflare.com/tepd-disaggregation/",
     "https://blog.cloudflare.com/autonomous-waf/",
     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
     "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -20,8 +21,7 @@
     "https://blog.cloudflare.com/obsessive-inference-optimization/",
     "https://blog.cloudflare.com/clairic-extraction-model/",
     "https://blog.cloudflare.com/verified-bots-accountability/",
-    "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/",
-    "https://blog.cloudflare.com/clef-faster-cheaper-multimodal/"
+    "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/"
   ],
   "consecutiveErrors": 0
 }
