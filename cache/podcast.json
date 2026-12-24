@@ -1,5 +1,5 @@
 {
-  "lastSuccess": "2026-12-23T17:21:37.059Z",
+  "lastSuccess": "2026-12-24T03:17:57.977Z",
   "articleCount": 17,
   "knownLinks": [
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19",
@@ -20,6 +20,5 @@
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-13",
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-10-29"
   ],
-  "consecutiveErrors": 1,
-  "lastError": "Failed to fetch https://finance.biggo.jp/podcast: The operation was aborted."
+  "consecutiveErrors": 0
 }
