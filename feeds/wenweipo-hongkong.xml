@@ -4,11 +4,18 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Thu, 24 Dec 2026 16:27:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 22:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[大批海內外旅客抵港體驗聖誕魅力　旅客豪言「不設消費上限」]]></title>
+            <link>https://www.wenweipo.com/a/202612/25/AP6b2d392ce4b0ab208cdd7de7.html</link>
+            <guid>https://www.wenweipo.com/a/202612/25/AP6b2d392ce4b0ab208cdd7de7.html</guid>
+            <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+            <description><![CDATA[聖誕鐘聲再次響起，香港全城換上節日盛裝，氣氛持續升溫！大批海內外旅客早於昨日平安夜抵港，親身體驗這座城市中西薈萃的獨特聖誕魅力。]]></description>
+        </item>
         <item>
             <title><![CDATA[警平安夜扣查3輛跨境「白牌車」]]></title>
             <link>https://www.wenweipo.com/a/202612/25/AP6b2d4811e4b0ab208cdd7ed4.html</link>
@@ -106,15 +113,6 @@
             <guid>https://www.wenweipo.com/a/202612/24/AP6b2d02cfe4b0ab208cdd7874.html</guid>
             <pubDate>Thu, 24 Dec 2026 11:32:29 GMT</pubDate>
             <description><![CDATA[平安夜，香港街頭早已換上節日裝飾，尖沙咀每晚更上演多媒體光影匯演，氣氛相當熱鬧。除了本地市民，也有不少旅客專程來港感受節日氣氛。記者平安夜在街頭訪問了三位旅客，了解她們對今年香港聖誕的感受。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[【校長講堂】迷你職場達人！小一學童職業初體驗，童心築未來：責任與感恩從制服開始]]></title>
-            <link>https://www.wenweipo.com/a/202612/24/AP6b2cfd04e4b0ab208cdd77e8.html</link>
-            <guid>https://www.wenweipo.com/a/202612/24/AP6b2cfd04e4b0ab208cdd77e8.html</guid>
-            <pubDate>Thu, 24 Dec 2026 11:07:47 GMT</pubDate>
-            <description><![CDATA[將軍澳官立小學校園變身「迷你社區」，航天員、空中服務員、外科醫生、機場特警、消防員……這些專業身影竟出現在小學校園？近日，將官小為一年級學生精心策劃了一場別開生面的「職業初體驗」活動，讓剛入學的孩子透過模擬職場任務，探索職業世界，並在遊戲中體會責任與感恩的真諦。
-
-沉浸式體驗：從制服到任務，點燃職業好奇心 活動中，校園搖身一變 ，成為了趣味職場，小一學生穿上各行業的迷你制服，親手完成不同崗位的挑戰]]></description>
         </item>
     </channel>
 </rss>
