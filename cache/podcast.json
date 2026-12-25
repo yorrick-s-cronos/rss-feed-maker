@@ -1,5 +1,5 @@
 {
-  "lastSuccess": "2026-12-24T23:28:29.853Z",
+  "lastSuccess": "2026-12-25T13:52:07.202Z",
   "articleCount": 17,
   "knownLinks": [
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19",
@@ -20,6 +20,5 @@
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-13",
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-10-29"
   ],
-  "consecutiveErrors": 1,
-  "lastError": "Failed to fetch https://finance.biggo.jp/podcast: HTTP 429 Too Many Requests"
+  "consecutiveErrors": 0
 }
