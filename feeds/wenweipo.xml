@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Fri, 25 Dec 2026 12:28:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 23:15:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[（有片）一票難求！APEC盛會主會場開放預約]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2ef905e4b0ab208cdd9f5e.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2ef905e4b0ab208cdd9f5e.html</guid>
+            <pubDate>Fri, 25 Dec 2026 23:15:15 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[跨年夜不愁回程！深圳4、13號線元旦延時　凌晨2點還有車]]></title>
             <link>https://www.wenweipo.com/a/202612/25/AP6b2e615ee4b0ab208cdd9673.html</link>
@@ -20,12 +26,6 @@
             <link>https://www.wenweipo.com/a/202612/25/AP6b2e5e25e4b0ab208cdd9629.html</link>
             <guid>https://www.wenweipo.com/a/202612/25/AP6b2e5e25e4b0ab208cdd9629.html</guid>
             <pubDate>Fri, 25 Dec 2026 12:14:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[灣區教研匯【3】教授篇│雙校一體、互補共進　科大頂尖學者的一天如何透視灣區教研協同？]]></title>
-            <link>https://www.wenweipo.com/a/202612/25/AP6b2cefe6e4b0ab208cdd76e8.html</link>
-            <guid>https://www.wenweipo.com/a/202612/25/AP6b2cefe6e4b0ab208cdd76e8.html</guid>
-            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）今期「港」乜嘢 | 轉盤抽顏色買聖誕禮物！$100「至抵組合」路人會估幾多錢？]]></title>
