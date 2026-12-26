@@ -4,11 +4,53 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Sat, 26 Dec 2026 05:06:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 12:37:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[廣東氣溫持續下降 最低氣溫跌破0℃]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fb50ce4b0ab208cddb62b.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fb50ce4b0ab208cddb62b.html</guid>
+            <pubDate>Sat, 26 Dec 2026 12:37:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[全國大眾冰雪季主會場首次設在廣東]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fb01fe4b0ab208cddb5ba.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fb01fe4b0ab208cddb5ba.html</guid>
+            <pubDate>Sat, 26 Dec 2026 12:16:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[王楚欽、林詩棟出戰乒超總決賽]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2faf40e4b0ab208cddb58a.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2faf40e4b0ab208cddb58a.html</guid>
+            <pubDate>Sat, 26 Dec 2026 12:12:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[防衛預算激增　日本擴軍路線愈加清晰]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fa5bfe4b0ab208cddb4a2.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fa5bfe4b0ab208cddb4a2.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:32:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[首輪節日停火結束後俄恢復對烏打擊　烏稱多地遭襲]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fa231e4b0ab208cddb462.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fa231e4b0ab208cddb462.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:17:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[美軍軍艦被拍攝到出現在古巴近海]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2f9ec0e4b0ab208cddb40e.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2f9ec0e4b0ab208cddb40e.html</guid>
+            <pubDate>Sat, 26 Dec 2026 11:02:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[（有片）「港」玩一Fun 鐘丨錯過等明年！「香港冬日美食節」入場攻略：六大展區食盡日韓台美食兼辦年貨]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2f4fd2e4b0ab208cddab68.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2f4fd2e4b0ab208cddab68.html</guid>
+            <pubDate>Sat, 26 Dec 2026 05:25:36 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[元朗村屋遇竊 失13萬元首飾現金]]></title>
             <link>https://www.wenweipo.com/a/202612/26/AP6b2f4b38e4b0ab208cddaacb.html</link>
@@ -16,28 +58,16 @@
             <pubDate>Sat, 26 Dec 2026 05:06:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[（有片）今期「港」乜嘢│慳妹年度金色記憶球 一轉回到2026最閃亮的日子]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2e63a8e4b0ab208cdd96ac.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2e63a8e4b0ab208cdd96ac.html</guid>
+            <pubDate>Sat, 26 Dec 2026 02:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[天文台︰本港早上氣溫降至12度或以下　大帽山一度跌至1.1度]]></title>
             <link>https://www.wenweipo.com/a/202612/26/AP6b2f1f3ce4b0ab208cdda40d.html</link>
             <guid>https://www.wenweipo.com/a/202612/26/AP6b2f1f3ce4b0ab208cdda40d.html</guid>
             <pubDate>Sat, 26 Dec 2026 01:58:18 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[（有片）一票難求！APEC盛會主會場開放預約]]></title>
-            <link>https://www.wenweipo.com/a/202612/26/AP6b2ef905e4b0ab208cdd9f5e.html</link>
-            <guid>https://www.wenweipo.com/a/202612/26/AP6b2ef905e4b0ab208cdd9f5e.html</guid>
-            <pubDate>Fri, 25 Dec 2026 23:15:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[跨年夜不愁回程！深圳4、13號線元旦延時　凌晨2點還有車]]></title>
-            <link>https://www.wenweipo.com/a/202612/25/AP6b2e615ee4b0ab208cdd9673.html</link>
-            <guid>https://www.wenweipo.com/a/202612/25/AP6b2e615ee4b0ab208cdd9673.html</guid>
-            <pubDate>Fri, 25 Dec 2026 12:28:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[元旦春節北上深圳「咩」都有！福田元旦春節系列活動即將啟幕]]></title>
-            <link>https://www.wenweipo.com/a/202612/25/AP6b2e5e25e4b0ab208cdd9629.html</link>
-            <guid>https://www.wenweipo.com/a/202612/25/AP6b2e5e25e4b0ab208cdd9629.html</guid>
-            <pubDate>Fri, 25 Dec 2026 12:14:28 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）今期「港」乜嘢 | 轉盤抽顏色買聖誕禮物！$100「至抵組合」路人會估幾多錢？]]></title>
@@ -50,36 +80,6 @@
             <link>https://www.wenweipo.com/a/202612/25/AP6b2e2a9ce4b0ab208cdd9111.html</link>
             <guid>https://www.wenweipo.com/a/202612/25/AP6b2e2a9ce4b0ab208cdd9111.html</guid>
             <pubDate>Fri, 25 Dec 2026 08:34:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[今期「港」乜嘢 │專家教路平買國產EV！年尾現貨劈價潮 唔使10萬就入場]]></title>
-            <link>https://www.wenweipo.com/a/202612/25/AP6b2d08b4e4b0ab208cdd790d.html</link>
-            <guid>https://www.wenweipo.com/a/202612/25/AP6b2d08b4e4b0ab208cdd790d.html</guid>
-            <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[滿屏的壓迫感！解放軍重裝運輸大場面來了]]></title>
-            <link>https://www.wenweipo.com/a/202612/25/AP6b2dd8dce4b0ab208cdd879c.html</link>
-            <guid>https://www.wenweipo.com/a/202612/25/AP6b2dd8dce4b0ab208cdd879c.html</guid>
-            <pubDate>Fri, 25 Dec 2026 02:45:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[今期「港」乜嘢｜旅行爆買狂搬行李？小心「手腕過勞」！物理治療師教安全搬運及伸展動作]]></title>
-            <link>https://www.wenweipo.com/a/202612/24/AP6b2ceea2e4b0ab208cdd76d0.html</link>
-            <guid>https://www.wenweipo.com/a/202612/24/AP6b2ceea2e4b0ab208cdd76d0.html</guid>
-            <pubDate>Thu, 24 Dec 2026 10:06:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[（有片）遼寧艦編隊長周期海上部署　意味着什麼？]]></title>
-            <link>https://www.wenweipo.com/a/202612/23/AP6b2b276ae4b005bed4caf651.html</link>
-            <guid>https://www.wenweipo.com/a/202612/23/AP6b2b276ae4b005bed4caf651.html</guid>
-            <pubDate>Wed, 23 Dec 2026 01:44:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[（有片）「巨型鐵甲」有幾個擋位？駕駛室視角揭秘]]></title>
-            <link>https://www.wenweipo.com/a/202612/23/AP6b2b24dfe4b005bed4caf5d1.html</link>
-            <guid>https://www.wenweipo.com/a/202612/23/AP6b2b24dfe4b005bed4caf5d1.html</guid>
-            <pubDate>Wed, 23 Dec 2026 01:33:17 GMT</pubDate>
         </item>
     </channel>
 </rss>
