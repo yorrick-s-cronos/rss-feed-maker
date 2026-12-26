@@ -4,11 +4,29 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Sat, 26 Dec 2026 12:37:30 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 15:28:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[美聯邦航空局對飛往邁阿密航班實施管制措施]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fdd27e4b0ab208cddba11.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fdd27e4b0ab208cddba11.html</guid>
+            <pubDate>Sat, 26 Dec 2026 15:28:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[俄媒稱約20架美國軍機向佛羅里達州集結]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fdcb3e4b0ab208cddb9fd.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fdcb3e4b0ab208cddb9fd.html</guid>
+            <pubDate>Sat, 26 Dec 2026 15:26:41 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[美國大使館受威脅　伊拉克加強首都安保]]></title>
+            <link>https://www.wenweipo.com/a/202612/26/AP6b2fdb40e4b0ab208cddb9d6.html</link>
+            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fdb40e4b0ab208cddb9d6.html</guid>
+            <pubDate>Sat, 26 Dec 2026 15:20:31 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[廣東氣溫持續下降 最低氣溫跌破0℃]]></title>
             <link>https://www.wenweipo.com/a/202612/26/AP6b2fb50ce4b0ab208cddb62b.html</link>
@@ -26,24 +44,6 @@
             <link>https://www.wenweipo.com/a/202612/26/AP6b2faf40e4b0ab208cddb58a.html</link>
             <guid>https://www.wenweipo.com/a/202612/26/AP6b2faf40e4b0ab208cddb58a.html</guid>
             <pubDate>Sat, 26 Dec 2026 12:12:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[防衛預算激增　日本擴軍路線愈加清晰]]></title>
-            <link>https://www.wenweipo.com/a/202612/26/AP6b2fa5bfe4b0ab208cddb4a2.html</link>
-            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fa5bfe4b0ab208cddb4a2.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:32:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[首輪節日停火結束後俄恢復對烏打擊　烏稱多地遭襲]]></title>
-            <link>https://www.wenweipo.com/a/202612/26/AP6b2fa231e4b0ab208cddb462.html</link>
-            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fa231e4b0ab208cddb462.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:17:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[美軍軍艦被拍攝到出現在古巴近海]]></title>
-            <link>https://www.wenweipo.com/a/202612/26/AP6b2f9ec0e4b0ab208cddb40e.html</link>
-            <guid>https://www.wenweipo.com/a/202612/26/AP6b2f9ec0e4b0ab208cddb40e.html</guid>
-            <pubDate>Sat, 26 Dec 2026 11:02:22 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[（有片）「港」玩一Fun 鐘丨錯過等明年！「香港冬日美食節」入場攻略：六大展區食盡日韓台美食兼辦年貨]]></title>

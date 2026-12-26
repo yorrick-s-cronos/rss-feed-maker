@@ -4,11 +4,18 @@
         <title>Podcast AI要約｜投資・金融番組のポイント整理 — BigGo ファイナンス</title>
         <link>https://finance.biggo.jp/podcast</link>
         <description>人気の金融 Podcast を AI 要約で効率的にチェック。各エピソードの重要ポイント、市場分析、投資インサイトを素早く把握。</description>
-        <lastBuildDate>Sat, 19 Dec 2026 16:57:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 16:13:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>ja</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/podcast.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AI支援のサイバー攻撃は2027年に3倍になり、経済を破綻させるのか？]]></title>
+            <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-26</link>
+            <guid>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-26</guid>
+            <pubDate>Sat, 26 Dec 2026 16:13:44 GMT</pubDate>
+            <description><![CDATA[AI支援のサイバー攻撃は2027年に3倍になり、経済を破綻させるのか？]]></description>
+        </item>
         <item>
             <title><![CDATA[AIは12〜24か月以内に楕円曲線暗号を破れるのか？]]></title>
             <link>https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19</link>
