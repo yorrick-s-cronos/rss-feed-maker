@@ -1,8 +1,9 @@
 {
-  "lastSuccess": "2026-12-27T08:54:04.615Z",
+  "lastSuccess": "2026-12-27T16:14:01.064Z",
   "articleCount": 25,
   "knownLinks": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
@@ -25,8 +26,7 @@
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
     "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "https://deepmind.google/blog/introducing-alphaproof-code/",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+    "https://deepmind.google/blog/introducing-alphaproof-code/"
   ],
   "consecutiveErrors": 0
 }
