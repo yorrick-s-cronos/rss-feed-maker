@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Mon, 28 Dec 2026 13:28:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 22:08:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[零下25℃！看邊防官兵一起踏雪巡邊]]></title>
+            <link>https://www.wenweipo.com/a/202612/29/AP6b32dde2e4b0ab208cddf7c7.html</link>
+            <guid>https://www.wenweipo.com/a/202612/29/AP6b32dde2e4b0ab208cddf7c7.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:08:32 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[從走出去到走進去　千餘名嘉賓深圳共探中國品牌出海之路]]></title>
             <link>https://www.wenweipo.com/a/202612/28/AP6b326406e4b0ab208cddf10d.html</link>
@@ -58,12 +64,6 @@
             <pubDate>Mon, 28 Dec 2026 03:02:33 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[高才通合資格大學減至197間　新增廈門大學]]></title>
-            <link>https://www.wenweipo.com/a/202612/28/AP6b31c22fe4b0ab208cdddc49.html</link>
-            <guid>https://www.wenweipo.com/a/202612/28/AP6b31c22fe4b0ab208cdddc49.html</guid>
-            <pubDate>Mon, 28 Dec 2026 01:58:05 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[元朗蛇羹店老字號蛇王倫  蛇羹ABC餐不加價！]]></title>
             <link>https://www.wenweipo.com/a/202612/27/AP6b30c684e4b0ab208cddcbde.html</link>
             <guid>https://www.wenweipo.com/a/202612/27/AP6b30c684e4b0ab208cddcbde.html</guid>
@@ -80,12 +80,6 @@
             <link>https://www.wenweipo.com/a/202612/27/AP6b304564e4b0ab208cddbe32.html</link>
             <guid>https://www.wenweipo.com/a/202612/27/AP6b304564e4b0ab208cddbe32.html</guid>
             <pubDate>Sat, 26 Dec 2026 22:53:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[美聯邦航空局對飛往邁阿密航班實施管制措施]]></title>
-            <link>https://www.wenweipo.com/a/202612/26/AP6b2fdd27e4b0ab208cddba11.html</link>
-            <guid>https://www.wenweipo.com/a/202612/26/AP6b2fdd27e4b0ab208cddba11.html</guid>
-            <pubDate>Sat, 26 Dec 2026 15:28:37 GMT</pubDate>
         </item>
     </channel>
 </rss>
