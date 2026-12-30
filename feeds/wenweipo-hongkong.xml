@@ -4,11 +4,18 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Wed, 30 Dec 2026 15:57:58 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 16:51:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[城大13跨學科研究獲研資局逾5300萬撥款 項目總數冠絕八大]]></title>
+            <link>https://www.wenweipo.com/a/202612/31/AP6b35367ce4b0ab208cde319d.html</link>
+            <guid>https://www.wenweipo.com/a/202612/31/AP6b35367ce4b0ab208cde319d.html</guid>
+            <pubDate>Wed, 30 Dec 2026 16:51:05 GMT</pubDate>
+            <description><![CDATA[香港城市大學在大學教育資助委員會轄下研究資助局最新公佈的2026/27年度「協作研究金」及「研究影響基金」評審結果中，共有13個跨學科研究項目成功獲批撥款，項目總數高居本港八大院校之首（不計及協作研究設備補助金），獲批總金額超過港幣5,300萬元，反映其科研實力持續獲得學界高度肯定。]]></description>
+        </item>
         <item>
             <title><![CDATA[6歲男童感染流感情況危殆 衞生防護中心指流感活躍程度大幅上升 籲快接種疫苗]]></title>
             <link>https://www.wenweipo.com/a/202612/30/AP6b352a07e4b0ab208cde311b.html</link>
@@ -108,13 +115,6 @@
             <guid>https://www.wenweipo.com/a/202612/30/AP6b34e1c8e4b0ab208cde2a33.html</guid>
             <pubDate>Wed, 30 Dec 2026 10:49:42 GMT</pubDate>
             <description><![CDATA[是次比賽總獎金及現金券逾港幣110,000，共設67個獎項，除了焦點項目「道路安全願景口號創作比賽」冠軍可獨得港幣10,000元現金獎，各組別的冠、亞、季軍除可獲現金獎外，更可獲贈由香港海洋公園贊助的入場門票；學生組亦特設「最踴躍參與學校獎」，表揚積極推動道路安全教育的學校。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[應對燃油及營運成本上漲 城巴市區及新界巴士網絡1月3日起調整票價]]></title>
-            <link>https://www.wenweipo.com/a/202612/30/AP6b34e1c2e4b0ab208cde2a32.html</link>
-            <guid>https://www.wenweipo.com/a/202612/30/AP6b34e1c2e4b0ab208cde2a32.html</guid>
-            <pubDate>Wed, 30 Dec 2026 10:49:36 GMT</pubDate>
-            <description><![CDATA[城巴（市區及新界巴士網絡專營權）將於2027年1月3日凌晨2時30分起實施新票價，平均調整幅度為9%，當中逾九成通勤路線每程調整1元或以下；城巴（機場及北大嶼山巴士網絡專營權）票價則維持不變。]]></description>
         </item>
     </channel>
 </rss>

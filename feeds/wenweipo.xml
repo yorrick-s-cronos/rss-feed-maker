@@ -4,11 +4,17 @@
         <title>文匯報</title>
         <link>https://www.wenweipo.com/</link>
         <description>文匯報 - 香港文匯網</description>
-        <lastBuildDate>Wed, 30 Dec 2026 15:59:30 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 22:05:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[寸步不讓！空軍飛行員驅逐外國軍機，現場畫面]]></title>
+            <link>https://www.wenweipo.com/a/202612/31/AP6b35801fe4b0ab208cde34fc.html</link>
+            <guid>https://www.wenweipo.com/a/202612/31/AP6b35801fe4b0ab208cde34fc.html</guid>
+            <pubDate>Wed, 30 Dec 2026 22:05:17 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[千億時尚產業集群再添國家級新名片　深圳車公廟入選工信部名單]]></title>
             <link>https://www.wenweipo.com/a/202612/30/AP6b352a63e4b0ab208cde311c.html</link>
@@ -68,12 +74,6 @@
             <link>https://www.wenweipo.com/a/202612/30/AP6b33924fe4b0ab208cde0c54.html</link>
             <guid>https://www.wenweipo.com/a/202612/30/AP6b33924fe4b0ab208cde0c54.html</guid>
             <pubDate>Wed, 30 Dec 2026 03:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[（有片）現場視頻來了！菲船隻非法侵權　川山艦：目標已驅離]]></title>
-            <link>https://www.wenweipo.com/a/202612/30/AP6b346e8fe4b0ab208cde1eda.html</link>
-            <guid>https://www.wenweipo.com/a/202612/30/AP6b346e8fe4b0ab208cde1eda.html</guid>
-            <pubDate>Wed, 30 Dec 2026 02:38:05 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[今期「港」乜嘢 | 港姐冠軍黃嘉雯化身「骨精雯」 推介福田3大Spa＋¥198任食潮汕菜]]></title>
