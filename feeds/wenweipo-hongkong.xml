@@ -4,11 +4,18 @@
         <title>文匯香港</title>
         <link>https://www.wenweipo.com/hongkong</link>
         <description>文匯報 - 香港新聞</description>
-        <lastBuildDate>Tue, 29 Dec 2026 15:58:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 00:09:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>ai-rss-feeds (https://github.com/yorrick-s-cronos/rss-feed-maker)</generator>
         <language>zh</language>
         <atom:link href="https://raw.githubusercontent.com/yorrick-s-cronos/rss-feed-maker/main/feeds/wenweipo-hongkong.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[全球首條！基建安全有它守護　香港建成150公里量子網]]></title>
+            <link>https://www.wenweipo.com/a/202612/30/AP6b344bb3e4b0ab208cde1a72.html</link>
+            <guid>https://www.wenweipo.com/a/202612/30/AP6b344bb3e4b0ab208cde1a72.html</guid>
+            <pubDate>Wed, 30 Dec 2026 00:09:21 GMT</pubDate>
+            <description><![CDATA[香港理工大學量子技術研究院昨日宣布，成功建成全球首條在真實網絡環境中長達150公里的高速量子芯片加密網絡。以被譽為人類已知最安全、利用量子物理特性的量子密鑰分發（QKD）加密技術，實現「一鑰一密」且能每秒更換一次密碼，勢將改寫網絡安全格局。團隊透露，相關成果已獲國際學術會議接納，料可於緊急應用層面發揮功效，但仍需進行環境部署，以驗證穩定性與可靠性。]]></description>
+        </item>
         <item>
             <title><![CDATA[旺角反罪惡行動截查逾500人 巡18處所拘女通緝犯]]></title>
             <link>https://www.wenweipo.com/a/202612/29/AP6b33d8c0e4b0ab208cde1353.html</link>
@@ -106,15 +113,6 @@
             <guid>https://www.wenweipo.com/a/202612/29/AP6b336d3de4b0ab208cde083c.html</guid>
             <pubDate>Tue, 29 Dec 2026 08:20:11 GMT</pubDate>
             <description><![CDATA[政府今日（29日）宣布，健康心靈先導計劃由即日起擴展至共9間地區康健中心，除原有屯門、油尖旺和東區地區康健中心外，新增中西區、深水、黃大仙、葵青、荃灣和元朗地區康健中心，讓更多有需要的市民能在社區層面，獲得免費的精神健康初步評估。被初步評估為有輕微至中度抑鬱或焦慮症狀的中心會員，將獲安排轉介至非政府機構作進一步評估和跟進，讓他們及早獲得適切的支援。]]></description>
-        </item>
-        <item>
-            <title><![CDATA[飛鵝山致命工傷│勞聯：譴責聘用非法勞工、漠視安全規例及人命安全]]></title>
-            <link>https://www.wenweipo.com/a/202612/29/AP6b336aa4e4b0ab208cde07fd.html</link>
-            <guid>https://www.wenweipo.com/a/202612/29/AP6b336aa4e4b0ab208cde07fd.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:09:07 GMT</pubDate>
-            <description><![CDATA[昨日（28日）飛鵝山一私人斜坡護土牆工程發生泥石塌下導致一名工人死亡、多名工人疑為非法勞工、僱主事後失聯事件。港九勞工社團聯會（下稱「勞聯」）今日（29日）表示，對事件深表關注及感到十分痛心，向離世工友致以深切哀悼，並向其家屬致以深切慰問。
-
-勞聯對事件作嚴正聲明指，據了解死者持雙程證入境，疑為非法勞工；連同死者，現場7名工人中有6人疑為非法勞工，僅1人持有香港身份證。勞聯譴責僱主聘用非法勞工，以及對人命安全不負責任的行為。聘用非法勞工本身屬違法，而非法勞工往往不熟悉香港的工作環境及安全規例，僱主刻意聘用他們，等同將工人置於較危險的處境，對工人的生命安全構成風險。是次事故造成一名工人死亡，正正反映這種不負責任行為所帶來的嚴重後果。勞聯促請當局徹查事件及追究責任。]]></description>
         </item>
     </channel>
 </rss>
