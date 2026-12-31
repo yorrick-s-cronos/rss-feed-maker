@@ -1,7 +1,8 @@
 {
-  "lastSuccess": "2026-12-31T02:45:20.694Z",
+  "lastSuccess": "2026-12-31T11:00:36.442Z",
   "articleCount": 50,
   "knownLinks": [
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2",
@@ -50,8 +51,7 @@
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
     "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1",
-    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4",
-    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3"
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4"
   ],
   "consecutiveErrors": 0
 }
