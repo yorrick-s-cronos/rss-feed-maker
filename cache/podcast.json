@@ -1,25 +1,10 @@
 {
-  "lastSuccess": "2027-01-01T17:28:33.145Z",
-  "articleCount": 18,
+  "lastSuccess": "2027-01-01T23:42:07.079Z",
+  "articleCount": 3,
   "knownLinks": [
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-26",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-12",
     "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-19",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-12-05",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-30",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-29",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-27",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-23",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-22",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-21",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-20",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-18",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-17",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-15",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-14",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-14-urgent",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-13",
-    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-10-29"
+    "https://finance.biggo.jp/podcast/show/frontline-tech-2026-11-30"
   ],
   "consecutiveErrors": 0
 }
